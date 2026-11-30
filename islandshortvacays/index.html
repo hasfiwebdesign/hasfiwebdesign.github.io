@@ -12,7 +12,7 @@
 <meta name="theme-color" content="#063a4a">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="img/hero-redang.webp">
+<link rel="preload" as="image" href="img/hero-dive1.webp">
 <style>
 :root{--navy:#063a4a;--navy2:#0b5566;--ink:#0f1b2d;--mute:#5b6b80;--line:#e6ebf2;--bg:#f6f8fb;--card:#fff;--cta:#ff5a3c;--cta2:#ff7a52;--teal:#2bb673;--gold:#ffb400;--red:#b3202a;--r:18px;--sh:0 10px 30px rgba(10,37,64,.10);--sh2:0 18px 50px rgba(10,37,64,.18)}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -627,8 +627,8 @@ let plan=JSON.parse(localStorage.getItem('isv_plan')||'[]'),fav=JSON.parse(local
 let curCat='all',curSort='pop',curRev='all';
 
 /* hero slides */
-const SL=['hero-redang','hero-perh','hero-beach','hero-lgk'];
-const SP={'hero-redang':'50% 60%','hero-perh':'50% 50%','hero-beach':'50% 40%','hero-lgk':'50% 55%'};
+const SL=['hero-dive1','hero-dive2','hero-dive3','hero-dive4'];
+const SP={'hero-dive1':'55% 50%','hero-dive2':'60% 50%','hero-dive3':'50% 50%','hero-dive4':'60% 50%'};
 $('#slides').innerHTML=SL.map((s,i)=>`<div class="${i?'':'on'}" style="background-image:url(${IMG}${s}.webp);background-position:${SP[s]}"></div>`).join('');
 $('#dots').innerHTML=SL.map((s,i)=>`<i class="${i?'':'on'}"></i>`).join('');
 let si=0;setInterval(()=>{const d=$$('#slides div'),o=$$('#dots i');d[si].classList.remove('on');o[si].classList.remove('on');si=(si+1)%d.length;d[si].classList.add('on');o[si].classList.add('on')},6000);
