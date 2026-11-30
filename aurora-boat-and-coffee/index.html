@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AURORA BOAT AND COFFEE | Pulau Redang</title>
+<meta name="description" content="AURORA BOAT AND COFFEE in Pulau Redang. Book on WhatsApp.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="AURORA BOAT AND COFFEE">
+<meta property="og:description" content="AURORA BOAT AND COFFEE in Pulau Redang. Book on WhatsApp.">
+<meta property="og:image" content="img/h1.webp">
+<meta name="theme-color" content="#063a4f">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/h1.webp">
+<style>
+:root{--navy:#063a4f;--navy2:#0c5f75;--ink:#0f1b2d;--mute:#5b6b80;--line:#e6ebf2;--bg:#f6f8fb;--card:#fff;--cta:#ff5a3c;--cta2:#ff7a52;--teal:#2bb673;--gold:#ffb400;--red:#b3202a;--r:18px;--sh:0 10px 30px rgba(10,37,64,.10);--sh2:0 18px 50px rgba(10,37,64,.18)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Plus Jakarta Sans","Noto Sans SC",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;overflow-x:hidden}
+body.zh{font-family:"Noto Sans SC","Plus Jakarta Sans",system-ui,sans-serif}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.ico{width:22px;height:22px;flex:none}
+/* header */
+.top{position:fixed;inset:0 0 auto 0;z-index:50;transition:.3s;padding:10px 0}
+.top .wrap{display:flex;align-items:center;gap:14px}
+.top.solid{background:rgba(10,37,64,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 6px 24px rgba(0,0,0,.18)}
+.brand{display:flex;align-items:center;gap:10px;color:#fff}
+.brand img{height:44px;width:auto;filter:drop-shadow(0 2px 6px rgba(0,0,0,.3))}
+.brand b{font-size:19px;letter-spacing:-.3px;line-height:1.05}.brand b em{font-style:normal;color:var(--gold)}
+.brand small{display:block;font-size:10.5px;font-weight:600;opacity:.85;letter-spacing:.3px}
+.nav{display:flex;gap:4px;margin-left:auto}
+.nav a{color:#fff;font-weight:600;font-size:14.5px;padding:9px 13px;border-radius:10px;opacity:.92}
+.nav a:hover{background:rgba(255,255,255,.12)}
+.lang{display:flex;background:rgba(255,255,255,.14);border-radius:999px;padding:3px;border:1px solid rgba(255,255,255,.22)}
+.lang button{color:#fff;font-size:12.5px;font-weight:700;padding:6px 10px;border-radius:999px;min-width:38px;white-space:nowrap}
+.lang button.on{background:#fff;color:var(--navy)}
+.wa-top{display:flex;align-items:center;gap:8px;background:#25d366;color:#fff;font-weight:700;font-size:14px;padding:10px 15px;border-radius:999px;box-shadow:0 6px 18px rgba(37,211,102,.35)}
+.wa-top .ico{width:19px;height:19px}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;padding:120px 0 150px}
+.slides,.slides div{position:absolute;inset:0}
+.slides div{background-size:cover;background-position:center;opacity:0;transition:opacity 1.6s ease;transform:scale(1.08)}
+.slides div.on{opacity:1;animation:kb 9s ease-out forwards}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,20,38,.45) 0%,rgba(6,20,38,0) 22%,rgba(6,20,38,0) 45%,rgba(6,20,38,.55) 72%,rgba(6,20,38,.85) 100%)}
+.slides div{filter:saturate(1.12) contrast(1.05) brightness(1.06)}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.pill{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(90deg,var(--cta),var(--cta2));padding:7px 15px;border-radius:999px;font-weight:700;font-size:13.5px;box-shadow:0 8px 22px rgba(255,90,31,.45)}
+.hero h1{font-size:clamp(38px,6.4vw,76px);line-height:1.02;letter-spacing:-1.8px;font-weight:800;margin:16px 0 14px;text-shadow:0 4px 30px rgba(0,0,0,.35);max-width:820px}
+.hero h1 span{color:#ffc93c;text-shadow:0 2px 0 rgba(120,50,0,.35),0 6px 28px rgba(0,0,0,.55)}
+.hero p.sub{font-size:clamp(15.5px,1.6vw,19px);max-width:620px;opacity:.95;font-weight:500}
+.proof{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0}
+.chip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:8px 14px;border-radius:999px;font-size:13.5px;font-weight:600}
+.chip .stars{color:var(--gold);letter-spacing:1px}
+.chip img{height:18px;width:18px}
+.dots{position:absolute;right:20px;bottom:170px;z-index:3;display:flex;flex-direction:column;gap:8px}
+.dots i{width:8px;height:8px;border-radius:9px;background:rgba(255,255,255,.5);transition:.3s}.dots i.on{height:26px;background:#fff}
+/* search */
+.search{position:relative;z-index:5;margin:-92px auto 0;max-width:1060px;background:#fff;border-radius:24px;box-shadow:var(--sh2);padding:14px;display:grid;grid-template-columns:1.5fr 1fr 1fr auto;gap:10px}
+.fld{display:flex;align-items:center;gap:12px;border:1.5px solid var(--line);border-radius:16px;padding:10px 14px;background:#fbfcfe;min-width:0}
+.fld:focus-within{border-color:var(--teal);box-shadow:0 0 0 4px rgba(15,181,168,.12)}
+.fld .ico{color:var(--teal)}
+.fld label{display:block;font-size:11.5px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.6px}
+.fld select,.fld input{width:100%;border:0;background:none;font:inherit;font-weight:700;font-size:15px;color:var(--ink);outline:0;padding:2px 0;appearance:none;-webkit-appearance:none}
+.fld>div{flex:1;min-width:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:800;border-radius:16px;padding:15px 26px;font-size:16px;transition:.2s}
+.btn-cta{background:linear-gradient(135deg,var(--cta),var(--cta2));color:#fff;box-shadow:0 10px 24px rgba(255,90,31,.35)}
+.btn-cta:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(255,90,31,.45)}
+.btn-ghost{border:2px solid rgba(255,255,255,.6);color:#fff}
+/* sections */
+section{padding:70px 0}
+.eyebrow{color:var(--cta);font-weight:800;font-size:13px;letter-spacing:1.4px;text-transform:uppercase}
+.h2{font-size:clamp(28px,3.6vw,42px);letter-spacing:-1px;line-height:1.1;font-weight:800;margin:6px 0 10px;color:var(--navy)}
+.lead{color:var(--mute);font-size:16.5px;max-width:640px}
+.sechead{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:26px;flex-wrap:wrap}
+/* categories */
+.cats{display:grid;grid-template-columns:repeat(8,1fr);gap:12px;margin-top:34px}
+.cat{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:16px 8px 13px;text-align:center;font-weight:700;font-size:13.5px;color:var(--navy);transition:.2s;box-shadow:0 2px 8px rgba(10,37,64,.04)}
+.cat .bub{width:52px;height:52px;margin:0 auto 9px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,#e8fbf9,#d6f3ff);color:var(--navy2)}
+.cat .bub svg{width:28px;height:28px}
+.cat:hover,.cat.on{border-color:var(--teal);transform:translateY(-3px);box-shadow:var(--sh)}
+.cat.on .bub{background:linear-gradient(135deg,var(--teal),#1aa0e6);color:#fff}
+/* trust */
+.trust{background:var(--navy);color:#fff;padding:26px 0;position:relative;overflow:hidden}
+.trust .wrap{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.tr{display:flex;align-items:center;gap:12px}
+.tr b{font-size:26px;font-weight:800;line-height:1}
+.tr small{display:block;font-size:12.5px;opacity:.8;font-weight:600;margin-top:3px}
+.tr .badge{width:46px;height:46px;border-radius:14px;background:rgba(255,255,255,.1);display:grid;place-items:center;flex:none}
+.tr .badge img,.tr .badge svg{width:26px;height:26px}
+/* cards */
+.sorts{display:flex;gap:8px;flex-wrap:wrap}
+.sorts button{padding:9px 15px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-weight:700;font-size:13.5px;color:var(--navy)}
+.sorts button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--card);border-radius:22px;overflow:hidden;box-shadow:var(--sh);transition:.25s;display:flex;flex-direction:column;cursor:pointer;position:relative}
+.card:hover{transform:translateY(-6px);box-shadow:var(--sh2)}
+.card .ph{position:relative;aspect-ratio:4/3;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .ph img{transform:scale(1.07)}
+.tag{position:absolute;left:12px;top:12px;background:var(--gold);color:#3b2600;font-weight:800;font-size:12px;padding:5px 11px;border-radius:999px}
+.tag.alt{background:#fff;color:var(--navy)}
+.heart{position:absolute;right:12px;top:12px;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;color:var(--navy);box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.heart.on{color:#ff3b5c}.heart.on svg{fill:#ff3b5c}
+.loc{position:absolute;left:12px;bottom:12px;background:rgba(10,37,64,.75);backdrop-filter:blur(6px);color:#fff;font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px;display:flex;gap:5px;align-items:center}
+.loc svg{width:13px;height:13px}
+.card .bd{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:17.5px;line-height:1.3;letter-spacing:-.2px;color:var(--navy);font-weight:800}
+.card .tg{color:var(--mute);font-size:13.5px;margin-top:3px}
+.meta{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0;color:var(--mute);font-size:13px;font-weight:600}
+.meta span{display:flex;align-items:center;gap:5px}.meta svg{width:16px;height:16px;color:var(--teal)}
+.rate{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--navy)}
+.rate .st{color:var(--gold)}
+.pr{display:flex;align-items:flex-end;justify-content:space-between;margin-top:auto;padding-top:12px;border-top:1px dashed var(--line)}
+.pr small{display:block;font-size:12px;color:var(--mute);font-weight:600}
+.pr b{font-size:24px;color:var(--cta);font-weight:800;letter-spacing:-.5px}.pr b i{font-style:normal;font-size:13px;color:var(--mute);font-weight:600}
+.add{display:flex;gap:8px}
+.add button{height:42px;border-radius:13px;font-weight:800;font-size:13px;padding:0 13px;white-space:nowrap}
+.b-plan{border:1.5px solid var(--line);color:var(--navy);background:#fff}
+.b-plan.on{background:#e8fbf9;border-color:var(--teal);color:#08776e}
+.b-go{background:var(--cta);color:#fff;width:42px;padding:0!important;display:grid;place-items:center}
+/* how */
+.how{background:linear-gradient(135deg,#0a2540,#103a66 60%,#0c5c7a);color:#fff;border-radius:32px;padding:46px;display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:center;position:relative;overflow:hidden}
+.how:before{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(15,181,168,.35),transparent 70%)}
+.how .h2{color:#fff}.how .lead{color:rgba(255,255,255,.8)}
+.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;position:relative}
+.step{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:18px}
+.step b{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:var(--cta);font-weight:800;margin-bottom:10px}
+.step h4{font-size:16px;margin-bottom:4px}.step p{font-size:13.5px;opacity:.8}
+.paybar{margin-top:22px;background:#fff;border-radius:16px;padding:12px 16px;display:flex;align-items:center;gap:14px}
+.paybar img{max-height:96px;width:auto;flex:1;min-width:0;object-fit:contain}
+.paybar span{color:var(--navy);font-weight:800;font-size:13px;white-space:nowrap;display:flex;align-items:center;gap:6px}
+/* reviews */
+.revtop{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:24px}
+.score{background:#fff;border-radius:22px;padding:20px 22px;box-shadow:var(--sh);display:flex;align-items:center;gap:16px}
+.score .big{font-size:44px;font-weight:800;color:var(--navy);line-height:1;letter-spacing:-1px}
+.score .st{color:var(--gold);font-size:18px;letter-spacing:2px}
+.score small{color:var(--mute);font-weight:600;font-size:13px;display:block}
+.score .lg{width:48px;height:48px;flex:none}
+.revs{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 18px;scrollbar-width:thin}
+.rv{flex:0 0 340px;scroll-snap-align:start;background:#fff;border-radius:22px;padding:20px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:10px}
+.rv .hd{display:flex;align-items:center;gap:11px}
+.av{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:16px;flex:none}
+.rv .nm{font-weight:800;font-size:14.5px;color:var(--navy);line-height:1.2}
+.rv .nm small{display:block;color:var(--mute);font-weight:600;font-size:12px}
+.rv .src{margin-left:auto;width:24px;height:24px}
+.rv .st{color:var(--gold);letter-spacing:1px}
+.rv p{font-size:14.5px;color:#2b3a4f}
+.rv .tp{font-size:12px;font-weight:700;color:#08776e;background:#e8fbf9;align-self:flex-start;padding:4px 10px;border-radius:999px}
+/* moments */
+.moments{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:220px 220px;gap:14px}
+.moments figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--sh)}
+.moments figure:first-child{grid-row:span 2}
+.moments img{width:100%;height:100%;object-fit:cover}
+.moments figcaption{position:absolute;left:12px;bottom:12px;background:rgba(10,37,64,.78);color:#fff;font-size:12.5px;font-weight:700;padding:6px 11px;border-radius:999px}
+/* partners */
+.partners{display:flex;align-items:center;justify-content:center;gap:46px;flex-wrap:wrap;padding:8px 0}
+.partners img{height:54px;width:auto;object-fit:contain}
+/* faq */
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+details{background:#fff;border-radius:18px;padding:18px 20px;box-shadow:0 4px 14px rgba(10,37,64,.06);border:1.5px solid var(--line)}
+details[open]{border-color:var(--teal)}
+summary{font-weight:800;color:var(--navy);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary:after{content:"+";font-size:22px;line-height:1;color:var(--teal)}details[open] summary:after{content:"–"}
+details p{margin-top:10px;color:var(--mute);font-size:14.5px}
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:22px}
+.cbox{background:#fff;border-radius:24px;padding:28px;box-shadow:var(--sh)}
+.cl{display:flex;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
+.cl:last-child{border:0}
+.cl .ib{width:42px;height:42px;border-radius:13px;background:#e8fbf9;color:#08776e;display:grid;place-items:center;flex:none}
+.cl b{display:block;color:var(--navy)}.cl span{color:var(--mute);font-size:14.5px}
+.map{border-radius:24px;overflow:hidden;box-shadow:var(--sh);min-height:360px}
+.map iframe{width:100%;height:100%;min-height:360px;border:0}
+footer{background:#06182c;color:rgba(255,255,255,.75);padding:44px 0 110px;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+footer img{height:60px;width:auto;margin-bottom:12px}
+footer h5{color:#fff;font-size:15px;margin-bottom:10px}
+footer a{display:block;padding:3px 0}
+.copy{text-align:center;margin-top:30px;font-size:12.5px;opacity:.6;grid-column:1/-1}
+/* mobile bar */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;box-shadow:0 -8px 30px rgba(10,37,64,.15);display:none;grid-template-columns:1fr 1.5fr 1.2fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+.mbar a,.mbar button{display:flex;align-items:center;justify-content:center;gap:7px;font-weight:800;font-size:14px;border-radius:14px;padding:12px 6px}
+.mbar .c{color:var(--navy);border:1.5px solid var(--line)}
+.mbar .w{background:#25d366;color:#fff}
+.mbar .b{background:var(--cta);color:#fff}
+.mbar .ico{width:19px;height:19px}
+/* plan fab + drawer */
+.fab{position:fixed;right:20px;bottom:24px;z-index:61;background:var(--navy);color:#fff;font-weight:800;border-radius:999px;padding:14px 20px;display:none;align-items:center;gap:10px;box-shadow:var(--sh2)}
+.fab.show{display:flex;animation:pop .4s}
+.fab em{font-style:normal;background:var(--cta);border-radius:999px;min-width:24px;height:24px;display:grid;place-items:center;font-size:13px}
+@keyframes pop{0%{transform:scale(.6)}70%{transform:scale(1.08)}100%{transform:scale(1)}}
+.ov{position:fixed;inset:0;background:rgba(6,20,38,.55);z-index:80;opacity:0;pointer-events:none;transition:.3s}
+.ov.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;right:0;top:0;bottom:0;width:min(420px,100%);background:#fff;z-index:81;transform:translateX(105%);transition:.35s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.dh{padding:20px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
+.dh h3{color:var(--navy)}
+.x{width:40px;height:40px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-size:22px}
+.dl{flex:1;overflow:auto;padding:16px 20px;display:flex;flex-direction:column;gap:12px}
+.pi{display:flex;gap:12px;align-items:center;background:var(--bg);border-radius:16px;padding:10px}
+.pi img{width:66px;height:66px;border-radius:12px;object-fit:cover}
+.pi b{font-size:14px;color:var(--navy);line-height:1.3;display:block}.pi small{color:var(--cta);font-weight:800}
+.pi button{margin-left:auto;color:var(--mute);font-size:20px;padding:6px}
+.df{padding:18px 20px calc(18px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+.df .tot{display:flex;justify-content:space-between;font-weight:800;color:var(--navy);margin-bottom:12px;font-size:17px}
+.df .btn{width:100%}
+/* detail */
+.detail{position:fixed;inset:0;z-index:70;background:var(--bg);overflow-y:auto;transform:translateY(100%);transition:transform .45s cubic-bezier(.2,.8,.2,1);-webkit-overflow-scrolling:touch}
+.detail.on{transform:none}
+.dgal{position:relative;height:min(62vh,560px);display:grid;grid-template-columns:2fr 1fr;gap:6px;background:#000}
+.dgal .g{background-size:cover;background-position:center}
+.dgal .side{display:grid;grid-template-rows:1fr 1fr;gap:6px}
+.dgal:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),transparent 25%,transparent 60%,rgba(0,0,0,.55));pointer-events:none}
+.dtop{position:absolute;left:0;right:0;top:0;z-index:3;display:flex;justify-content:space-between;padding:16px 20px}
+.circ{width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.95);display:grid;place-items:center;color:var(--navy);box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.dcnt{position:absolute;right:20px;bottom:18px;z-index:3;background:rgba(0,0,0,.6);color:#fff;font-size:13px;font-weight:700;padding:7px 12px;border-radius:999px}
+.dbody{display:grid;grid-template-columns:1fr 380px;gap:30px;padding:28px 20px 140px;max-width:1200px;margin:0 auto}
+.dbody>*{min-width:0}
+.dmain>.blk{background:#fff;border-radius:22px;padding:24px;box-shadow:0 4px 18px rgba(10,37,64,.06);margin-bottom:16px}
+.dmain h1{font-size:clamp(26px,3.2vw,36px);line-height:1.15;letter-spacing:-.8px;color:var(--navy);font-weight:800}
+.dmain .tg{color:var(--mute);margin-top:6px;font-size:16px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}
+.fact{background:var(--bg);border-radius:14px;padding:12px}
+.fact svg{width:20px;height:20px;color:var(--teal)}
+.fact small{display:block;color:var(--mute);font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;margin-top:6px}
+.fact b{font-size:14px;color:var(--navy);display:block;line-height:1.3}
+.tabs{position:sticky;top:0;z-index:4;background:rgba(246,248,251,.95);backdrop-filter:blur(10px);display:flex;gap:6px;overflow-x:auto;padding:10px 0;margin-bottom:6px;scrollbar-width:none}
+.tabs a{white-space:nowrap;padding:9px 15px;border-radius:999px;background:#fff;font-weight:700;font-size:13.5px;color:var(--navy);border:1.5px solid var(--line)}
+.blk h2{font-size:21px;color:var(--navy);margin-bottom:14px;letter-spacing:-.3px}
+.hl{display:flex;flex-wrap:wrap;gap:8px}
+.hl span{background:#e8fbf9;color:#08776e;font-weight:700;font-size:13.5px;padding:7px 12px;border-radius:999px}
+.tl{position:relative;padding-left:30px}
+.tl:before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--teal),var(--cta))}
+.tl li{list-style:none;position:relative;padding:0 0 18px}
+.tl li:before{content:attr(data-n);position:absolute;left:-30px;top:0;width:24px;height:24px;border-radius:50%;background:#fff;border:2px solid var(--teal);font-size:11px;font-weight:800;display:grid;place-items:center;color:var(--navy)}
+.tl b{color:var(--navy);display:block}.tl p{color:var(--mute);font-size:14.5px}
+.inc{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.inc ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.inc li{display:flex;gap:9px;font-size:14.5px}
+.inc li:before{content:"✓";color:#fff;background:var(--teal);width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:800;flex:none;margin-top:2px}
+.inc .no li:before{content:"✕";background:#c9d3df}
+.inc h4{margin-bottom:10px;color:var(--navy)}
+.notes li{margin:0 0 8px 18px;color:#2b3a4f;font-size:14.5px}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.menu div{background:var(--bg);border-radius:14px;padding:14px}
+.menu b{color:var(--cta);font-size:12.5px;text-transform:uppercase;letter-spacing:.6px}
+.menu p{font-size:14.5px;color:var(--navy);font-weight:600}
+/* booking */
+.book{position:sticky;top:20px;background:#fff;border-radius:24px;box-shadow:var(--sh2);padding:22px;align-self:start}
+.book .from{color:var(--mute);font-size:13px;font-weight:600}
+.book .from b{display:block;color:var(--cta);font-size:30px;letter-spacing:-.6px}
+.opt{display:flex;flex-direction:column;gap:8px;margin:14px 0}
+.opt label{display:flex;gap:10px;align-items:flex-start;border:1.5px solid var(--line);border-radius:14px;padding:11px 12px;cursor:pointer}
+.opt label.on{border-color:var(--cta);background:#fff6f2}
+.opt input{margin-top:4px;accent-color:var(--cta)}
+.opt b{font-size:14px;color:var(--navy);display:block}.opt small{color:var(--mute);font-size:12.5px}
+.bl{font-size:12px;font-weight:800;color:var(--mute);text-transform:uppercase;letter-spacing:.6px;margin:14px 0 7px}
+.inp{width:100%;border:1.5px solid var(--line);border-radius:13px;padding:12px;font:inherit;font-weight:700;color:var(--navy);background:#fbfcfe}
+.tk{display:flex;align-items:center;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--line)}
+.tk b{font-size:14px;color:var(--navy);display:block}.tk small{color:var(--mute);font-size:12.5px}
+.stp{display:flex;align-items:center;gap:10px}
+.stp button{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--line);font-size:18px;font-weight:700;color:var(--navy);display:grid;place-items:center}
+.stp button:disabled{opacity:.35}
+.stp span{min-width:18px;text-align:center;font-weight:800}
+.total{display:flex;justify-content:space-between;align-items:center;margin:16px 0 12px;font-weight:800;color:var(--navy)}
+.total b{font-size:26px;color:var(--navy)}
+.book .btn{width:100%}
+.sec{display:flex;align-items:center;justify-content:center;gap:7px;color:var(--mute);font-size:12.5px;font-weight:600;margin-top:10px;text-align:center}
+.sec svg{width:15px;height:15px;color:var(--teal)}
+.warn{color:#c2410c;font-size:12.5px;font-weight:700;margin-top:6px;display:none}
+.dbar{display:none}
+.sov{position:fixed;inset:0;background:rgba(6,20,38,.55);z-index:84;display:none}.sov.on{display:block}
+.shx{display:none}
+/* reveal */
+.rv-in{opacity:0;transform:translateY(24px);transition:.7s cubic-bezier(.2,.8,.2,1)}
+.rv-in.vis{opacity:1;transform:none}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(20px);background:var(--navy);color:#fff;font-weight:700;padding:12px 18px;border-radius:999px;z-index:90;opacity:0;transition:.3s;pointer-events:none;font-size:14px}
+.toast.on{opacity:1;transform:translateX(-50%)}
+/* responsive */
+@media(max-width:1020px){.nav{display:none}.grid{grid-template-columns:repeat(2,1fr)}.cats{grid-template-columns:repeat(4,1fr)}.trust .wrap{grid-template-columns:repeat(3,1fr)}.how{grid-template-columns:1fr;padding:32px}.dbody{grid-template-columns:1fr}.book{position:static}.revtop{grid-template-columns:1fr}}
+@media(max-width:720px){
+ .wrap{padding:0 16px}
+ .brand img{height:24px}.brand b{font-size:15px}.brand small{display:none}.top .wrap{gap:8px}.lang{margin-left:auto}
+ .wa-top span{display:none}.wa-top{padding:10px}
+ .lang button{padding:5px 8px;min-width:32px;font-size:12px}
+ .hero{padding:100px 0 130px;min-height:92svh}
+ .hero h1{letter-spacing:-1.2px}
+ .dots{display:none}
+ .search{grid-template-columns:1fr 1fr;margin:-96px 12px 0;padding:12px;border-radius:22px}
+ .search .fld:first-child,.search .btn{grid-column:1/-1}
+ section{padding:52px 0}
+ .cats{display:flex;overflow-x:auto;gap:10px;margin:26px -16px 0;padding:4px 16px 8px;scrollbar-width:none}
+ .cat{flex:0 0 96px}
+ .trust .wrap{grid-template-columns:1fr 1fr;gap:18px}
+ .grid{grid-template-columns:1fr}
+ .card{flex-direction:row;border-radius:20px}
+ .card .ph{width:40%;aspect-ratio:auto;min-height:190px}
+ .card .bd{padding:13px 13px 14px;width:60%}
+ .card h3{font-size:15px}.card .tg{display:none}
+ .meta{gap:8px;font-size:12px;margin:8px 0}
+ .pr b{font-size:20px;white-space:nowrap}.pr b i{font-size:11.5px}.pr{gap:8px;flex-wrap:wrap}.add{margin-left:auto}
+ .add button{height:38px}.b-plan{padding:0 9px!important;font-size:12px!important}
+ .heart{width:32px;height:32px}.tag{font-size:11px;left:8px;top:8px}.loc{display:none}
+ .steps{grid-template-columns:1fr}
+ .paybar{flex-direction:column;align-items:stretch}
+ .rv{flex-basis:84%}
+ .moments{grid-template-columns:1fr 1fr;grid-template-rows:200px 150px 150px}
+ .moments figure:first-child{grid-column:span 2;grid-row:auto}
+ .partners{gap:24px}.partners img{height:40px}
+ .faq,.contact,.inc,.menu{grid-template-columns:1fr}
+ footer .wrap{grid-template-columns:1fr}
+ .mbar{display:grid}
+ .fab{bottom:86px;right:14px}
+ .dgal{grid-template-columns:1fr;height:46vh}.dgal .side{display:none}
+ .facts{grid-template-columns:1fr 1fr}
+ .dbody{padding:18px 14px 130px;gap:16px}
+ .dmain>.blk{padding:18px}
+ .book{display:none}
+ .book.sheet .shx{display:grid}
+ .book.sheet{display:block;position:fixed;left:0;right:0;bottom:0;top:auto;z-index:85;border-radius:24px 24px 0 0;max-height:88vh;overflow:auto;padding:20px 18px calc(20px + env(safe-area-inset-bottom));animation:up .35s}
+ @keyframes up{from{transform:translateY(100%)}to{transform:none}}
+ .dbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:72;background:#fff;box-shadow:0 -8px 30px rgba(10,37,64,.18);padding:12px 16px calc(12px + env(safe-area-inset-bottom));align-items:center;justify-content:space-between;gap:12px}
+ .dbar small{color:var(--mute);font-size:12px;font-weight:600;display:block}.dbar b{color:var(--cta);font-size:22px}
+ .dbar .btn{padding:14px 22px}
+}
+.season{display:flex;gap:10px;align-items:flex-start;background:#fff7e6;border:1px solid #ffd58a;color:#6b4500;border-radius:14px;padding:12px 14px;font-size:14px;line-height:1.5;margin:16px 0 0;max-width:640px}
+.season b{color:#3d2700}
+.hero .season{background:rgba(255,247,230,.95)}
+.card .mons{position:absolute;left:12px;bottom:44px;background:#fff7e6;color:#6b4500;font-size:12px;font-weight:700;padding:4px 9px;border-radius:999px}
+.safe{background:linear-gradient(160deg,#063a4a,#0b5566);color:#fff;border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:14px;justify-content:center}
+.safe h3{font-size:24px;line-height:1.25}
+.safe p{color:#d6e8ec;line-height:1.6}
+.safe .acc{background:rgba(255,255,255,.1);border:1px dashed rgba(255,255,255,.4);border-radius:14px;padding:14px 16px;font-weight:700;letter-spacing:.3px}
+.safe .acc small{display:block;font-weight:500;color:#bfe0e6;letter-spacing:0;margin-bottom:4px}
+.rv .src.wa{color:#25d366}
+.brand img{border-radius:50%;background:#fff}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+ <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 21s-7-6.1-7-11.5a7 7 0 1 1 14 0C19 14.9 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+ <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+ <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 20a6.5 6.5 0 0 0-3-5.5"/></g></symbol>
+ <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></g></symbol>
+ <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></g></symbol>
+ <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 20.5s-8-4.6-8-10.6A4.6 4.6 0 0 1 12 7a4.6 4.6 0 0 1 8 2.9c0 6-8 10.6-8 10.6Z"/></symbol>
+ <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-share" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.4M8.2 13.2l7.6 4.4"/></g></symbol>
+ <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></symbol>
+ <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6Z"/><path d="m9 12 2 2 4-4"/></g></symbol>
+ <symbol id="i-car" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 16V11l2-5h10l2 5v5"/><path d="M3 16h18v3H3z"/><circle cx="7.5" cy="13.5" r=".6"/><circle cx="16.5" cy="13.5" r=".6"/></g></symbol>
+ <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></g></symbol>
+ <symbol id="i-g" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36a12 12 0 1 1 0-24c3 0 5.8 1.1 7.9 3l5.7-5.7A20 20 0 1 0 44 24c0-1.2-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8A12 12 0 0 1 24 12c3 0 5.8 1.1 7.9 3l5.7-5.7A20 20 0 0 0 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2A12 12 0 0 1 12.7 28l-6.5 5A20 20 0 0 0 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3a12 12 0 0 1-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.2-.1-2.4-.4-3.5z"/></symbol>
+ <symbol id="c-all" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><rect x="5" y="5" width="9" height="9" rx="2.5"/><rect x="18" y="5" width="9" height="9" rx="2.5"/><rect x="5" y="18" width="9" height="9" rx="2.5"/><rect x="18" y="18" width="9" height="9" rx="2.5"/></g></symbol>
+ <symbol id="c-sky" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 7 29 4"/><path d="M16 5.5V10"/><rect x="10" y="10" width="12" height="11" rx="3"/><path d="M10 15h12M3 28c5-3 9-3 13 0s9 3 13 0"/></g></symbol>
+ <symbol id="c-mangrove" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M16 22V12M16 16l-5 6M16 16l5 6M10 23l-3 4M22 23l3 4"/><path d="M8 12c0-4 4-7 8-7s8 3 8 7c-3 1-13 1-16 0Z"/><path d="M3 28h26"/></g></symbol>
+ <symbol id="c-atv" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="5"/><circle cx="24" cy="21" r="5"/><path d="M8 21l5-7h7l4 7M13 14l-2-4h5M20 14l2-4"/></g></symbol>
+ <symbol id="c-boat" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h24l-3 6H7Z"/><path d="M15 19V5l9 11h-9M15 8l-6 8h6"/><path d="M3 29c3-2 6-2 9 0s6 2 9 0 6-2 8 0"/></g></symbol>
+ <symbol id="c-food" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 18h24a12 12 0 0 1-24 0Z"/><path d="M11 13c0-2 2-2 2-4M16 13c0-2 2-2 2-4M21 13c0-2 2-2 2-4"/></g></symbol>
+ <symbol id="c-sun" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M8 20a8 8 0 0 1 16 0M3 20h26M16 5v3M6 10l2 2M26 10l-2 2M6 25h20M10 29h12"/></g></symbol>
+ <symbol id="c-family" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="10" cy="8" r="3"/><circle cx="22" cy="8" r="3"/><circle cx="16" cy="17" r="2.5"/><path d="M5 27v-6a5 5 0 0 1 10 0M17 27v-6a5 5 0 0 1 10 0M13 27v-3a3 3 0 0 1 6 0v3"/></g></symbol>
+ <symbol id="c-jet" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h18l6-4-3-3h-6l-4-4h-4l2 4H8Z"/><path d="M3 26c3-2 6-2 9 0s6 2 9 0 6-2 8 0"/></g></symbol>
+</svg>
+
+<header class="top" id="top">
+ <div class="wrap">
+  <a class="brand" href="#" onclick="closeDetail();window.scrollTo({top:0});return false"><span style="width:40px;height:40px;border-radius:50%;background:var(--cta);color:#fff;display:grid;place-items:center;font-weight:800">AB</span><div><b>AURORA<em>BOAT</em></b><small data-t="b_sub"></small></div></a>
+  <nav class="nav"><a href="#tours" data-t="nav_tours">Trips</a><a href="#reviews" data-t="nav_reviews">Reviews</a><a href="#how" data-t="nav_how">How to book</a><a href="#contact" data-t="nav_contact">Contact</a></nav>
+  <div class="lang" role="group" aria-label="Language"><button data-l="en" class="on">EN</button><button data-l="ms">BM</button></div>
+  <a class="wa-top" id="waTop" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg><span data-t="wa">WhatsApp</span></a>
+ </div>
+</header>
+
+<section class="hero" id="hero">
+ <div class="slides" id="slides"></div>
+ <div class="dots" id="dots"></div>
+ <div class="wrap">
+  <span class="pill">🚤 <span data-t="pill"></span></span>
+  <h1 data-th="h1"></h1>
+  <p class="sub" data-t="sub"></p>
+  <div class="proof">
+   <span class="chip">⭐ <span data-th="chip0">&lt;b&gt;5.0&lt;/b&gt; from 60 Google reviews</span></span>
+   <span class="chip">💬 <span data-th="chip1">Reply fast on WhatsApp</span></span>
+   <span class="chip">🌏 <span data-th="chip2">English &amp; Bahasa Melayu</span></span>
+  </div>
+  <div class="season"><span>🌊</span><span data-th="season"></span></div>
+ </div>
+</section>
+
+<div class="wrap">
+ <form class="search" id="search" onsubmit="doSearch(event)">
+  <div class="fld"><svg class="ico"><use href="#i-search"/></svg><div><label data-t="s_what">Where do you want to go?</label><select id="sWhat"></select></div></div>
+  <div class="fld"><svg class="ico"><use href="#i-cal"/></svg><div><label data-t="s_date">Date</label><input type="date" id="sDate"></div></div>
+  <div class="fld"><svg class="ico"><use href="#i-users"/></svg><div><label data-t="s_pax">Guests</label><select id="sPax"></select></div></div>
+  <button class="btn btn-cta" type="submit"><svg class="ico"><use href="#i-search"/></svg><span data-t="s_btn">Search</span></button>
+ </form>
+</div>
+
+<section id="tours">
+ <div class="wrap">
+  <div class="cats" id="cats"></div>
+ </div>
+</section>
+
+<div class="trust">
+ <div class="wrap">
+  <div class="tr"><div class="badge">⭐</div><div><b data-t="tb0">5.0</b><small data-t="ts0"></small></div></div>
+  <div class="tr"><div class="badge">💬</div><div><b data-t="tb1">WhatsApp</b><small data-t="ts1"></small></div></div>
+  <div class="tr"><div class="badge">📍</div><div><b data-t="tb2">Pulau Redang</b><small data-t="ts2"></small></div></div>
+ </div>
+</div>
+
+<section style="padding-top:56px">
+ <div class="wrap">
+  <div class="sechead rv-in">
+   <div><div class="eyebrow" data-t="e_tours">Trips & Packages</div><h2 class="h2" data-t="h_tours">Pick your island</h2><p class="lead" data-t="l_tours">Real 2026 prices from our team. Tap any trip to see the route, what's included and the price for your group.</p></div>
+   <div class="sorts" id="sorts"><button class="on" data-s="pop" data-t="so_pop">Popular</button><button data-s="low" data-t="so_low">Price: low to high</button><button data-s="short" data-t="so_short">Shortest</button></div>
+  </div>
+  <div class="grid" id="grid"></div>
+ </div>
+</section>
+
+<section id="how" style="padding-top:20px">
+ <div class="wrap">
+  <div class="how rv-in">
+   <div><div class="eyebrow" style="color:#ffb27d" data-t="e_how">Book in 2 minutes</div><h2 class="h2" data-t="h_how">Choose, send, and we handle the rest.</h2><p class="lead" data-t="l_how">Pick a trip and your date, and the price adds up as you go. Send it to us on WhatsApp and a small deposit locks your seat on the boat.</p></div>
+   <div class="steps">
+    <div class="step"><b>1</b><h4 data-t="st1">Choose your trip</h4><p data-t="st1p">Day trip, island stay, mangrove or honeymoon package.</p></div>
+    <div class="step"><b>2</b><h4 data-t="st2">Pick date & guests</h4><p data-t="st2p">Adults, children or boat size, the total updates live.</p></div>
+    <div class="step"><b>3</b><h4 data-t="st3">Send on WhatsApp</h4><p data-t="st3p">Your booking arrives complete, no need to type it all again.</p></div>
+    <div class="step"><b>4</b><h4 data-t="st4">Pay deposit, done</h4><p data-t="st4p">Deposit from RM20 per person, paid only to the company account.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="reviews">
+ <div class="wrap">
+  <div class="sechead rv-in"><div><div class="eyebrow" data-t="e_rev">Real feedback</div><h2 class="h2" data-t="h_rev">What our guests told us</h2><p class="lead" data-t="l_rev">Messages guests sent us on WhatsApp after their trip.</p></div>
+   <div class="sorts" id="rsrc"><button class="on" data-r="all" data-t="r_all">All</button></div></div>
+  <div class="revtop rv-in">
+   <div class="score"><div class="lg" style="font-size:34px">⭐</div><div><div class="big">5.0</div><div class="st">★★★★★</div><small data-t="sc0"></small></div></div>
+   <div class="score"><div class="lg" style="font-size:34px">💬</div><div><div class="big">60</div><div class="st">★★★★★</div><small data-t="sc1"></small></div></div>
+  </div>
+  <div class="revs" id="revs"></div>
+ </div>
+</section>
+
+<section style="padding-top:10px">
+ <div class="wrap">
+  <div class="sechead rv-in"><div><div class="eyebrow" data-t="e_mom">Real moments</div><h2 class="h2" data-t="h_mom">Groups we have taken to the islands</h2></div></div>
+  <div class="moments rv-in">
+   <figure><img src="img/m1.webp" alt="AURORA BOAT AND COFFEE" loading="lazy"><figcaption data-t="mo0"></figcaption></figure>
+   <figure><img src="img/m2.webp" alt="AURORA BOAT AND COFFEE" loading="lazy"><figcaption data-t="mo1"></figcaption></figure>
+   <figure><img src="img/m3.webp" alt="AURORA BOAT AND COFFEE" loading="lazy"><figcaption data-t="mo2"></figcaption></figure>
+   <figure><img src="img/m4.webp" alt="AURORA BOAT AND COFFEE" loading="lazy"><figcaption data-t="mo3"></figcaption></figure>
+   <figure><img src="img/m5.webp" alt="AURORA BOAT AND COFFEE" loading="lazy"><figcaption data-t="mo4"></figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section style="padding-top:20px">
+ <div class="wrap">
+  <div class="sechead rv-in"><div><div class="eyebrow">FAQ</div><h2 class="h2" data-t="h_faq">Good to know</h2></div></div>
+  <div class="faq rv-in" id="faq"></div>
+ </div>
+</section>
+
+<section id="contact" style="padding-top:20px">
+ <div class="wrap">
+  <div class="contact rv-in">
+   <div class="cbox"><div class="eyebrow" data-t="e_con">Talk to our team</div><h2 class="h2" style="font-size:30px" data-t="h_con">Plan your trip with us</h2>
+    <div class="cl"><div class="ib"><svg class="ico"><use href="#i-pin"/></svg></div><div><b>Pulau Redang</b><span>
+Auroraboat&drinkshop Tanjung tengah, Pulau Redang, 21090 Kuala Terengganu, Terengganu</span></div></div>
+    <div class="cl"><div class="ib"><svg class="ico"><use href="#i-phone"/></svg></div><div><b data-t="c_ph"></b><span><a href="tel:+60173798567">+60173798567</a></span></div></div>
+    <div class="cl"><div class="ib"><svg class="ico"><use href="#i-clock"/></svg></div><div><b data-t="c_hr"></b><span><span data-t="c_hr2"></span></span></div></div>
+    <a class="btn btn-cta" id="waCon" target="_blank" rel="noopener" style="margin-top:14px;width:100%;background:#25d366;box-shadow:0 10px 24px rgba(37,211,102,.35)"><svg class="ico"><use href="#i-wa"/></svg><span data-t="c_wa">Chat with us on WhatsApp</span></a>
+   </div>
+   <div class="map"><iframe loading="lazy" title="Map" src="https://www.google.com/maps?q=AURORA+BOAT+AND+COFFEE+Pulau+Redang&output=embed"></iframe></div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <div><b style="font-size:24px;color:#fff">AURORA BOAT AND COFFEE</b><p data-t="f_about"></p></div>
+  <div><h5 data-t="nav_tours">Trips</h5><div id="fTours"></div></div>
+  <div><h5 data-t="nav_contact">Contact</h5><a href="tel:+60173798567">+60173798567</a><a href="#contact">Pulau Redang</a></div>
+  <div class="copy">© 2026 AURORA BOAT AND COFFEE</div>
+ </div>
+</footer>
+
+<div class="mbar"><a class="c" href="tel:+60173798567"><svg class="ico"><use href="#i-phone"/></svg><span data-t="call">Call</span></a><a class="w" id="waBar" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>WhatsApp</a><button class="b" onclick="document.getElementById('tours').scrollIntoView()"><span data-t="booknow">Book Now</span></button></div>
+<button class="fab" id="fab" onclick="openPlan()">🚤 <span data-t="myplan">My island plan</span> <em id="fabN">0</em></button>
+
+<div class="ov" id="ov" onclick="closePlan();closeSheet()"></div>
+<aside class="drawer" id="drawer"><div class="dh"><h3 data-t="myplan">My island plan</h3><button class="x" onclick="closePlan()">×</button></div><div class="dl" id="planList"></div><div class="df"><div class="tot"><span data-t="est">Estimated from</span><span id="planTot">RM0</span></div><a class="btn btn-cta" id="planWa" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg><span data-t="sendplan">Send my plan on WhatsApp</span></a></div></aside>
+
+<div class="detail" id="detail"></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const WA='60173798567';
+const IMG='img/';
+const RATE="5.0 \u00b7 60 Google reviews";
+const T={"en": {"nav_tours": "Trips", "nav_reviews": "Reviews", "nav_how": "How to book", "nav_contact": "Contact", "wa": "WhatsApp", "s_what": "Where do you want to go?", "s_date": "Date", "s_pax": "Guests", "s_btn": "Search", "s_any": "All trips & packages", "pax": "guest", "paxs": "guests", "e_tours": "Trips", "h_tours": "Choose your trip", "l_tours": "Pick an option and your date. We reply on WhatsApp with the price and availability.", "so_pop": "Popular", "so_low": "Price: low to high", "so_short": "Shortest", "from": "From", "per": "", "plan": "+ Plan", "planned": "✓ Planned", "ask": "Ask price", "opens": "Opens March 2027", "guestfav": "Guest favourite", "season_d": "This island is closed for the monsoon from November to February. Choose a date from 1 March 2027.", "e_how": "Book in 2 minutes", "h_how": "Choose, send, and we handle the rest.", "l_how": "Pick a package and your date, and the price adds up as you go. Send it to us on WhatsApp and our team confirms your booking.", "st1": "Choose your trip", "st1p": "Day trip, island hopping, private or group trip.", "st2": "Pick date & guests", "st2p": "Choose your date and how many people are joining.", "st3": "Send on WhatsApp", "st3p": "Send it on WhatsApp and we reply with the price and availability.", "st4": "We confirm on WhatsApp", "st4p": "Our team confirms your booking and sends the details.", "e_rev": "Real reviews", "h_rev": "What our guests say", "l_rev": "Real reviews from Google.", "r_all": "All", "e_mom": "Real moments", "h_mom": "Real moments from our guests", "h_faq": "Good to know", "e_con": "Talk to our team", "h_con": "Plan your trip with us", "c_ph": "Phone & WhatsApp", "c_em": "Email", "c_wa": "Chat with us on WhatsApp", "call": "Call", "booknow": "Book Now", "myplan": "My trip plan", "est": "Estimated from", "sendplan": "Send my plan on WhatsApp", "added": "Added to your plan", "removed": "Removed from plan", "saved": "Saved", "d_over": "Overview", "d_iti": "Route", "d_inc": "Included", "d_menu": "Menu", "d_notes": "Good to know", "d_faq": "FAQ", "d_rev": "Guest reviews", "d_dur": "Duration", "d_grp": "Group", "d_pick": "Pickup", "d_loc": "Location", "d_yes": "Pickup can be arranged", "d_no": "Meet at jetty", "d_high": "Highlights", "inc": "Included", "exc": "Not included", "b_opt": "Choose package", "b_date": "Date", "b_slot": "Time slot", "b_qty": "Quantity", "total": "Total", "b_btn": "Book on WhatsApp", "b_sec": "Confirmed by our team on WhatsApp", "b_need": "Please choose a date", "b_min": "Minimum", "b_mons": "Closed for the monsoon (Nov to Feb). Please choose a date from March.", "sel": "Select options", "askd": "Price depends on date and group size. Choose your package and we will reply with the price on WhatsApp.", "b_chk": "Check price on WhatsApp", "b_sub": "Pulau Redang", "pill": "Pulau Redang · Boat rental service", "h1": "Snorkelling Trip in Pulau Redang <span>with a local crew</span>", "sub": "AURORA BOAT in Pulau Redang. Pick a trip and your date, and we reply on WhatsApp with the price and plan.", "season": "<b>Monsoon break:</b> Pulau Redang closes from November to February. We open again in March 2027, so book early.", "chip0": "<b>5.0</b> from 60 Google reviews", "chip1": "Reply fast on WhatsApp", "chip2": "English & Bahasa Melayu", "ts0": "Google rating", "ts1": "Book on WhatsApp", "ts2": "Local team", "sc0": "Google rating", "sc1": "Google reviews", "mo0": "Photo from our guests", "mo1": "Photo from our guests", "mo2": "Photo from our guests", "mo3": "Photo from our guests", "mo4": "Photo from our guests", "trustline": "5.0 on Google · 60 reviews", "c_hr": "Reply on WhatsApp", "c_hr2": "Message us any time, we reply as soon as we can", "f_about": "AURORA BOAT AND COFFEE. Pulau Redang.", "cats": {"all": "All", "trip": "Trips", "private": "Private", "group": "Groups"}, "faq": [["How do I book?", "Choose an option, pick your date and send it on WhatsApp. We reply with the price and availability."], ["Can I ask about a group or a private trip?", "Yes. Tell us your group size and plan, and we will reply with a quote."], ["When are you open?", "From March to October. The area closes for the monsoon from November to February, so the next season opens in March 2027."]], "tb0": "5.0", "tb1": "WhatsApp", "tb2": "Pulau Redang"}, "ms": {"nav_tours": "Trip", "nav_reviews": "Ulasan", "nav_how": "Cara tempah", "nav_contact": "Hubungi", "wa": "WhatsApp", "s_what": "Nak ke mana?", "s_date": "Tarikh", "s_pax": "Peserta", "s_btn": "Cari", "s_any": "Semua trip & pakej", "pax": "orang", "paxs": "orang", "e_tours": "Trip", "h_tours": "Pilih trip", "l_tours": "Pilih pilihan dan tarikh. Kami balas di WhatsApp dengan harga dan kekosongan.", "so_pop": "Popular", "so_low": "Harga: rendah ke tinggi", "so_short": "Paling singkat", "from": "Dari", "per": "", "plan": "+ Pelan", "planned": "✓ Dalam pelan", "ask": "Tanya harga", "opens": "Dibuka Mac 2027", "guestfav": "Pilihan tetamu", "season_d": "Pulau ini ditutup kerana monsun dari November hingga Februari. Pilih tarikh mulai 1 Mac 2027.", "e_how": "Tempah dalam 2 minit", "h_how": "Pilih, hantar, selebihnya kami uruskan.", "l_how": "Pilih pakej dan tarikh, harga dikira terus. Hantar kepada kami di WhatsApp dan pasukan kami sahkan tempahan anda.", "st1": "Pilih trip", "st1p": "Day trip, island hopping, trip persendirian atau kumpulan.", "st2": "Pilih tarikh & peserta", "st2p": "Pilih tarikh dan bilangan peserta.", "st3": "Hantar di WhatsApp", "st3p": "Hantar di WhatsApp dan kami balas dengan harga serta kekosongan.", "st4": "Kami sahkan di WhatsApp", "st4p": "Pasukan kami sahkan tempahan dan hantar butiran.", "e_rev": "Ulasan sebenar", "h_rev": "Kata tetamu kami", "l_rev": "Ulasan sebenar dari Google.", "r_all": "Semua", "e_mom": "Detik sebenar", "h_mom": "Detik sebenar tetamu kami", "h_faq": "Perlu tahu", "e_con": "Bercakap dengan pasukan kami", "h_con": "Rancang trip anda bersama kami", "c_ph": "Telefon & WhatsApp", "c_em": "E-mel", "c_wa": "Mesej kami di WhatsApp", "call": "Telefon", "booknow": "Tempah", "myplan": "Pelan trip saya", "est": "Anggaran dari", "sendplan": "Hantar pelan saya di WhatsApp", "added": "Ditambah ke pelan", "removed": "Dibuang dari pelan", "saved": "Disimpan", "d_over": "Ringkasan", "d_iti": "Laluan", "d_inc": "Termasuk", "d_menu": "Menu", "d_notes": "Perlu tahu", "d_faq": "Soalan lazim", "d_rev": "Ulasan tetamu", "d_dur": "Tempoh", "d_grp": "Kumpulan", "d_pick": "Ambil", "d_loc": "Lokasi", "d_yes": "Jemputan boleh diatur", "d_no": "Jumpa di jeti", "d_high": "Sorotan", "inc": "Termasuk", "exc": "Tidak termasuk", "b_opt": "Pilih pakej", "b_date": "Tarikh", "b_slot": "Slot masa", "b_qty": "Kuantiti", "total": "Jumlah", "b_btn": "Tempah di WhatsApp", "b_sec": "Disahkan pasukan kami di WhatsApp", "b_need": "Sila pilih tarikh", "b_min": "Minimum", "b_mons": "Ditutup kerana monsun (Nov hingga Feb). Sila pilih tarikh mulai Mac.", "sel": "Pilih pakej", "askd": "Harga ikut tarikh dan bilangan peserta. Pilih pakej dan kami balas harga di WhatsApp.", "b_chk": "Semak harga di WhatsApp", "b_sub": "Pulau Redang", "pill": "Pulau Redang · Boat rental service", "h1": "Trip Snorkeling di Pulau Redang <span>bersama krew tempatan</span>", "sub": "AURORA BOAT di Pulau Redang. Pilih trip dan tarikh, kami balas di WhatsApp dengan harga dan jadual.", "season": "<b>Cuti monsun:</b> Pulau Redang ditutup dari November hingga Februari. Kami dibuka semula Mac 2027, jadi tempah awal.", "chip0": "<b>5.0</b> daripada 60 ulasan Google", "chip1": "Balas cepat di WhatsApp", "chip2": "Bahasa Melayu & English", "ts0": "Rating Google", "ts1": "Tempah di WhatsApp", "ts2": "Pasukan tempatan", "sc0": "Rating Google", "sc1": "Ulasan Google", "mo0": "Gambar dari tetamu kami", "mo1": "Gambar dari tetamu kami", "mo2": "Gambar dari tetamu kami", "mo3": "Gambar dari tetamu kami", "mo4": "Gambar dari tetamu kami", "trustline": "5.0 di Google · 60 ulasan", "c_hr": "Balas di WhatsApp", "c_hr2": "Mesej kami bila-bila masa, kami balas secepat mungkin", "f_about": "AURORA BOAT AND COFFEE. Pulau Redang.", "cats": {"all": "Semua", "trip": "Trip", "private": "Persendirian", "group": "Kumpulan"}, "faq": [["Bagaimana nak tempah?", "Pilih pilihan, tarikh dan hantar di WhatsApp. Kami balas dengan harga dan kekosongan."], ["Boleh tanya trip kumpulan atau persendirian?", "Boleh. Beritahu saiz kumpulan dan rancangan anda, kami balas dengan sebut harga."], ["Bila dibuka?", "Dari Mac hingga Oktober. Kawasan ini ditutup kerana monsun dari November hingga Februari, jadi musim seterusnya dibuka Mac 2027."]], "tb0": "5.0", "tb1": "WhatsApp", "tb2": "Pulau Redang"}};
+let L='en';
+const tr=k=>T[L][k]??T.en[k]??k;
+const TOURS=[
+{id:'snorkel',cat:['trip'],pop:1,tag:'Popular',mons:true,ask:true,img:'c1',gal:["c1", "m1", "m2"],
+ t:{en:'Snorkelling Trip',ms:'Trip Snorkeling'},g:{en:'Swim with reef fish in clear water',ms:'Berenang bersama ikan karang di air jernih'},
+ dur:'Ask us',durH:1,grp:'Adults & children',pick:false,loc:'Pulau Redang',from:0,unit:'/pax',
+ over:'Swim with reef fish in clear water. Tell us your date and how many people are joining, and AURORA BOAT replies on WhatsApp with the price and the plan.',
+ high:['Swim with reef fish in clear water','Local team in Pulau Redang','Reply on WhatsApp'],
+ inc:['Ask us what is included for your date'],
+ notes:['Price depends on date and group size.','Closed for the monsoon from November to February. Open again in March 2027.'],
+ opts:[{n:'Snorkelling Trip',tk:[{l:'Adult',p:0,def:2},{l:'Child',p:0}]}],kw:/./},
+{id:'dive',cat:['trip'],pop:2,tag:'Ask price',mons:true,ask:true,img:'c2',gal:["c2", "m2", "m3"],
+ t:{en:'Diving Trip',ms:'Trip Menyelam'},g:{en:'Guided dives at the best spots',ms:'Selaman berpandu di lokasi terbaik'},
+ dur:'Ask us',durH:2,grp:'Adults & children',pick:false,loc:'Pulau Redang',from:0,unit:'/pax',
+ over:'Guided dives at the best spots. Tell us your date and how many people are joining, and AURORA BOAT replies on WhatsApp with the price and the plan.',
+ high:['Guided dives at the best spots','Local team in Pulau Redang','Reply on WhatsApp'],
+ inc:['Ask us what is included for your date'],
+ notes:['Price depends on date and group size.','Closed for the monsoon from November to February. Open again in March 2027.'],
+ opts:[{n:'Diving Trip',tk:[{l:'Adult',p:0,def:2},{l:'Child',p:0}]}],kw:/./},
+{id:'private',cat:['private'],pop:3,tag:'Private',mons:true,ask:true,img:'c3',gal:["c3", "m3", "m4"],
+ t:{en:'Private Trip',ms:'Trip Persendirian'},g:{en:'Only your group, your own timing',ms:'Hanya kumpulan anda, masa ikut anda'},
+ dur:'Ask us',durH:3,grp:'Your group only',pick:false,loc:'Pulau Redang',from:0,unit:'/group',
+ over:'Only your group, your own timing. Tell us your date and how many people are joining, and AURORA BOAT replies on WhatsApp with the price and the plan.',
+ high:['Only your group, your own timing','Local team in Pulau Redang','Reply on WhatsApp'],
+ inc:['Ask us what is included for your date'],
+ notes:['Price depends on date and group size.','Closed for the monsoon from November to February. Open again in March 2027.'],
+ opts:[{n:'Private Trip',tk:[{l:'People',p:0,def:4}]}],kw:/./},
+{id:'group',cat:['group'],pop:4,tag:'Groups',mons:true,ask:true,img:'c4',gal:["c4", "m4", "m5"],
+ t:{en:'Family, School & Company Groups',ms:'Kumpulan Keluarga, Sekolah & Syarikat'},g:{en:'We arrange everything for big groups',ms:'Kami uruskan semua untuk kumpulan besar'},
+ dur:'Ask us',durH:4,grp:'Big groups',pick:false,loc:'Pulau Redang',from:0,unit:'',
+ over:'We arrange everything for big groups. Tell us your date and how many people are joining, and AURORA BOAT replies on WhatsApp with the price and the plan.',
+ high:['We arrange everything for big groups','Local team in Pulau Redang','Reply on WhatsApp'],
+ inc:['Ask us what is included for your date'],
+ notes:['Price depends on date and group size.','Closed for the monsoon from November to February. Open again in March 2027.'],
+ opts:[{n:'Family, School & Company Groups',tk:[{l:'People',p:0,def:20}]}],kw:/./}
+];
+const REV=[["g", "Karen Lau", "2 months ago", "We had the most wonderful private boat tour with owner Azmi . It was a truly magical experience. Azmi's kind hospitality made our tour the highlight of our trip. He knew the BEST spots to snorkel. The treats in his cafe is a MUST HAVE ! Delicious coffee , pastries and muffins . Thank you Azmi 😊", "Trip"], ["g", "Rochelle Jones", "4 months ago", "The best location in Redang, for the view and the best coffees / teas. He also takes out the most fabulous boat tours. Highly recommend for coffee and boat tours/ snorkeling.", "Trip"], ["g", "Cat Van", "8 months ago", "I recently spent my spring break in Redang, and my time with Azmi and Aurora was definitely the highlight of the trip. From the start, Azmi was genuinely friendly, attentive, and accommodating.", "Trip"], ["g", "lh (Kira)", "3 months ago", "We had an amazing experience with Aurora Boat & Coffee during my snorkeling trip in Redang. Azmi was incredibly friendly, patient, and professional — made the whole outing feel safe and enjoyable from start to finish.", "Trip"], ["g", "Николай Лихоманов", "5 months ago", "Azmi is great person, great Capitan and guide. He took us to amazing private private trips and manly because of him this trip to Penang was so great. Also, he does make some great coffee!", "Trip"], ["g", "Leezee Jo (Jojococonut)", "a year ago", "If you’re looking for a more private and relaxed experience, I strongly suggest booking a private boat with Aurora and letting Azima take you out to sea. He knows the perfect timing and less crowded spots, so you can really enjoy the beautiful scenery in peace.", "Trip"]];
+
+const COLORS=['#0fb5a8','#ff5a1f','#1a73e8','#8b5cf6','#e11d48','#0a2540','#d97706','#059669'];
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const rm=n=>'RM'+n.toLocaleString('en-MY');
+const tt=o=>o[L]||o.en;
+const wa=(msg)=>'https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+let plan=JSON.parse(localStorage.getItem('aurox_plan')||'[]'),fav=JSON.parse(localStorage.getItem('aurox_fav')||'[]');
+let curCat='all',curSort='pop',curRev='all';
+
+/* hero slides */
+const SL=["h1", "h2", "h3"];
+const SP={"h1": "50% 50%", "h2": "50% 50%", "h3": "50% 50%"};
+$('#slides').innerHTML=SL.map((s,i)=>`<div class="${i?'':'on'}" style="background-image:url(${IMG}${s}.webp);background-position:${SP[s]}"></div>`).join('');
+$('#dots').innerHTML=SL.map((s,i)=>`<i class="${i?'':'on'}"></i>`).join('');
+let si=0;setInterval(()=>{const d=$$('#slides div'),o=$$('#dots i');d[si].classList.remove('on');o[si].classList.remove('on');si=(si+1)%d.length;d[si].classList.add('on');o[si].classList.add('on')},6000);
+
+const ICON={"all": "c-all", "trip": "c-boat", "private": "c-jet", "group": "c-family"};
+function renderCats(){$('#cats').innerHTML=Object.keys(ICON).map(k=>`<button class="cat ${k===curCat?'on':''}" data-c="${k}"><div class="bub"><svg><use href="#${ICON[k]}"/></svg></div>${tr('cats')[k]}</button>`).join('');
+ $$('.cat').forEach(b=>b.onclick=()=>{curCat=b.dataset.c;renderCats();renderGrid();$('#grid').scrollIntoView({behavior:'smooth',block:'start'})});}
+function card(x){const pl=plan.includes(x.id),fv=fav.includes(x.id);
+ return `<article class="card rv-in" data-id="${x.id}"><div class="ph"><img src="${IMG}${x.img}.webp" alt="${x.t.en}" loading="lazy"><span class="tag ${x.ask?'alt':''}">${x.tag}</span><button class="heart ${fv?'on':''}" data-f="${x.id}" aria-label="Save"><svg class="ico" style="width:19px;height:19px"><use href="#i-heart"/></svg></button><span class="loc"><svg><use href="#i-pin"/></svg>${x.loc}</span></div>
+ <div class="bd"><h3>${tt(x.t)}</h3><div class="tg">${tt(x.g)}</div><div class="meta"><span><svg><use href="#i-clock"/></svg>${x.dur}</span><span><svg><use href="#i-users"/></svg>${x.grp}</span>${x.pick?`<span><svg><use href="#i-car"/></svg>${tr('d_yes')}</span>`:''}</div>
+ <div class="rate">${x.mons?`<span style="color:#9a6200">🌊 ${tr('opens')}</span>`:`<span class="st">★★★★★</span> <span style="color:var(--mute);font-weight:600">${RATE||tr('guestfav')}</span>`}</div>
+ <div class="pr"><div>${x.ask?`<small>&nbsp;</small><b style="font-size:18px">${tr('ask')}</b>`:`<small>${tr('from')}</small><b>${rm(x.from)}<i>${x.unit}</i></b>`}</div><div class="add">${x.ask?'':`<button class="b-plan ${pl?'on':''}" data-p="${x.id}">${pl?tr('planned'):tr('plan')}</button>`}<button class="b-go" aria-label="Open"><svg class="ico" style="width:20px;height:20px"><use href="#i-arrow"/></svg></button></div></div></div></article>`}
+function renderGrid(){let a=TOURS.filter(x=>curCat==='all'||x.cat.includes(curCat));
+ if(curSort==='low')a=[...a].sort((p,q)=>(p.ask?1e9:p.from)-(q.ask?1e9:q.from));else if(curSort==='short')a=[...a].sort((p,q)=>p.durH-q.durH);else a=[...a].sort((p,q)=>p.pop-q.pop);
+ $('#grid').innerHTML=a.map(card).join('');
+ $$('#grid .card').forEach(c=>c.onclick=e=>{const f=e.target.closest('[data-f]'),p=e.target.closest('[data-p]');if(f){toggleFav(f.dataset.f);return}if(p){togglePlan(p.dataset.p);return}openDetail(c.dataset.id)});
+ observe();}
+function toggleFav(id){fav=fav.includes(id)?fav.filter(x=>x!==id):[...fav,id];localStorage.setItem('aurox_fav',JSON.stringify(fav));if(fav.includes(id))toast(tr('saved'));renderGrid();}
+function togglePlan(id){const on=plan.includes(id);plan=on?plan.filter(x=>x!==id):[...plan,id];localStorage.setItem('aurox_plan',JSON.stringify(plan));toast(on?tr('removed'):tr('added'));renderGrid();renderPlan();}
+function renderPlan(){const items=plan.map(id=>TOURS.find(t=>t.id===id)).filter(Boolean);$('#fabN').textContent=items.length;$('#fab').classList.toggle('show',items.length>0);
+ $('#planList').innerHTML=items.map(x=>`<div class="pi"><img src="${IMG}${x.img}.webp" alt=""><div><b>${tt(x.t)}</b><small>${tr('from')} ${rm(x.from)}${x.unit}</small></div><button onclick="togglePlan('${x.id}')">×</button></div>`).join('')||'<p style="color:var(--mute)">—</p>';
+ const tot=items.reduce((s,x)=>s+x.from,0);$('#planTot').textContent=rm(tot);
+ $('#planWa').href=wa('Hi AURORA BOAT! I would like to plan these trips:\n'+items.map((x,i)=>`${i+1}. ${x.t.en} (from ${rm(x.from)}${x.unit})`).join('\n')+'\n\nDates: \nGuests: ');}
+function openPlan(){$('#drawer').classList.add('on');$('#ov').classList.add('on')}
+function closePlan(){$('#drawer').classList.remove('on');$('#ov').classList.remove('on')}
+
+function renderRevs(){const a=REV.filter(r=>curRev==='all'||r[0]===curRev);$('#revs').innerHTML=a.map(revCard).join('')}
+function revCard(r,i){const c=COLORS[(r[1].charCodeAt(0)+r[1].length)%COLORS.length];return `<div class="rv"><div class="hd"><div class="av" style="background:${c}">${r[1].charAt(0).toUpperCase()}</div><div class="nm">${r[1]}<small>${r[2]}</small></div>${r[0]==='g'?'<svg class="src"><use href="#i-g"/></svg>':'<svg class="src wa"><use href="#i-wa"/></svg>'}</div><div class="st">★★★★★</div><p>${r[3]}</p><span class="tp">${r[4]}</span></div>`}
+$$('#rsrc button').forEach(b=>b.onclick=()=>{$$('#rsrc button').forEach(x=>x.classList.remove('on'));b.classList.add('on');curRev=b.dataset.r;renderRevs()});
+$$('#sorts button').forEach(b=>b.onclick=()=>{$$('#sorts button').forEach(x=>x.classList.remove('on'));b.classList.add('on');curSort=b.dataset.s;renderGrid()});
+
+function renderFaq(){$('#faq').innerHTML=tr('faq').map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('')}
+function renderSearch(){const v=$('#sWhat').value;$('#sWhat').innerHTML=`<option value="">${tr('s_any')}</option>`+TOURS.map(x=>`<option value="${x.id}">${tt(x.t)}</option>`).join('');$('#sWhat').value=v;
+ const pv=$('#sPax').value||'2';$('#sPax').innerHTML=Array.from({length:12},(_,i)=>`<option value="${i+1}">${i+1} ${i?tr('paxs'):tr('pax')}</option>`).join('');$('#sPax').value=pv;}
+function doSearch(e){e.preventDefault();const id=$('#sWhat').value;if(id){openDetail(id,{date:$('#sDate').value,pax:+$('#sPax').value})}else{curCat='all';renderCats();renderGrid();$('#grid').scrollIntoView({behavior:'smooth'})}}
+
+/* detail */
+let D=null,st={};
+function openDetail(id,pre){const x=TOURS.find(t=>t.id===id);if(!x)return;D=x;
+ st={opt:0,qty:{},date:(pre&&pre.date)||'',slot:x.slots?x.slots[0]:''};
+ (x.opts[0]?.tk||[]).forEach((k,i)=>st.qty[i]=k.def||0);
+ if(pre&&pre.pax&&x.opts[0]&&/pax|Adult|person/i.test(x.opts[0].tk[0].l))st.qty[0]=Math.max(pre.pax,x.opts[0].tk[0].min||0);
+ renderDetail();$('#detail').classList.add('on');$('#detail').scrollTop=0;document.body.style.overflow='hidden';
+ if(location.hash!=='#tour/'+id)history.pushState({d:id},'', '#tour/'+id);}
+function closeDetail(){if(!$('#detail').classList.contains('on'))return;$('#detail').classList.remove('on');document.body.style.overflow='';closeSheet();if(location.hash.startsWith('#tour/'))history.pushState({},'',location.pathname);}
+window.onpopstate=()=>{const m=location.hash.match(/^#tour\/(.+)/);if(m)openDetail(m[1]);else closeDetail()};
+function ticketsHtml(){const x=D;if(!x.opts.length)return '';const o=x.opts[st.opt];
+ return o.tk.map((k,i)=>`<div class="tk"><div><b>${k.l}</b><small>${k.p?rm(k.p):''}${k.min?`${k.p?' · ':''}${tr('b_min')} ${k.min}`:''}</small></div><div class="stp"><button data-m="${i}" ${(st.qty[i]||0)<=(k.min||0)?'disabled':''}>−</button><span>${st.qty[i]||0}</span><button data-a="${i}">+</button></div></div>`).join('')}
+function total(){const x=D;if(!x.opts.length)return 0;return x.opts[st.opt].tk.reduce((s,k,i)=>s+k.p*(st.qty[i]||0),0)}
+function bookHtml(){const x=D;const today=new Date();today.setDate(today.getDate()+1);const min=today.toISOString().slice(0,10);
+ if(x.ask&&!x.opts.length)return `<div class="from">${tt(x.g)}</div><a class="btn btn-cta" style="margin-top:14px;background:#25d366" target="_blank" rel="noopener" href="${wa('Hi AURORA BOAT! I am interested in the '+x.t.en+'. What is the price and availability?')}"><svg class="ico"><use href="#i-wa"/></svg>${tr('ask')}</a>`;
+ return `${x.ask?`<div class="from" style="font-size:15px;color:var(--mute);padding-right:44px">${tr('askd')}</div>`:`<div class="from">${tr('from')}<b>${rm(x.from)}<span style="font-size:14px;color:var(--mute)">${x.unit}</span></b></div>`}
+ ${x.opts.length>1?`<div class="bl">${tr('b_opt')}</div><div class="opt">${x.opts.map((o,i)=>`<label class="${i===st.opt?'on':''}"><input type="radio" name="opt" value="${i}" ${i===st.opt?'checked':''}><div><b>${o.n}${o.tk[0].p?' · '+rm(o.tk[0].p):''}</b>${o.d?`<small>${o.d}</small>`:''}</div></label>`).join('')}</div>`:''}
+ <button class="x shx" onclick="closeSheet()" style="position:absolute;right:14px;top:14px">×</button><div class="bl">${tr('b_date')}</div><input class="inp" type="date" id="bDate" min="${x.mons&&min<'2027-03-01'?'2027-03-01':min}" value="${st.date}"><div class="warn" id="bWarn"></div>
+ ${x.slots?`<div class="bl">${tr('b_slot')}</div><select class="inp" id="bSlot">${x.slots.map(s=>`<option ${s===st.slot?'selected':''}>${s}</option>`).join('')}</select>`:''}
+ <div class="bl">${tr('b_qty')}</div><div id="bTk">${ticketsHtml()}</div>
+ ${x.ask?'':`<div class="total"><span>${tr('total')}</span><b id="bTot">${rm(total())}</b></div>`}
+ <button class="btn btn-cta" id="bGo"><svg class="ico"><use href="#i-wa"/></svg>${x.ask?tr('b_chk'):tr('b_btn')}</button>
+ <div class="sec"><svg><use href="#i-shield"/></svg>${tr('b_sec')}</div>
+ `}
+function renderDetail(){const x=D;const g=x.gal.concat(x.gal).slice(0,3);
+ const revs=REV.filter(r=>x.kw.test(r[3]+' '+r[4]));const rr=(revs.length?revs:REV).slice(0,6);
+ const tabs=[['ov',tr('d_over')],x.iti&&['it',tr('d_iti')],x.inc&&['in',tr('d_inc')],x.menu&&['mn',tr('d_menu')],x.notes&&['nt',tr('d_notes')],x.faq&&['fq',tr('d_faq')],['rv',tr('d_rev')]].filter(Boolean);
+ $('#detail').innerHTML=`<div class="dgal"><div class="g" style="background-image:url(${IMG}${g[0]}.webp)"></div><div class="side"><div class="g" style="background-image:url(${IMG}${g[1]}.webp)"></div><div class="g" style="background-image:url(${IMG}${g[2]}.webp)"></div></div>
+ <div class="dtop"><button class="circ" onclick="closeDetail()" aria-label="Back"><svg class="ico"><use href="#i-back"/></svg></button><div style="display:flex;gap:10px"><button class="circ" onclick="shareT()" aria-label="Share"><svg class="ico"><use href="#i-share"/></svg></button><button class="circ" onclick="toggleFav('${x.id}');this.style.color=fav.includes('${x.id}')?'#ff3b5c':''" aria-label="Save"><svg class="ico"><use href="#i-heart"/></svg></button></div></div><span class="dcnt">📷 ${x.gal.length}</span></div>
+ <div class="dbody"><div class="dmain">
+  <div class="blk" id="ov"><span class="tag" style="position:static;display:inline-block;margin-bottom:10px">${x.tag}</span><h1>${tt(x.t)}</h1><div class="tg">${tt(x.g)}</div>
+   <div class="rate" style="margin-top:10px;font-size:14px;flex-wrap:wrap"><span class="st">★★★★★</span> <span style="color:var(--mute)">${tr('trustline')}</span></div>${x.mons?`<div class="season">🌊 <span>${tr('season_d')}</span></div>`:''}
+   <div class="facts"><div class="fact"><svg><use href="#i-clock"/></svg><small>${tr('d_dur')}</small><b>${x.dur}</b></div><div class="fact"><svg><use href="#i-users"/></svg><small>${tr('d_grp')}</small><b>${x.grp}</b></div><div class="fact"><svg><use href="#i-car"/></svg><small>${tr('d_pick')}</small><b>${x.pick?tr('d_yes'):tr('d_no')}</b></div><div class="fact"><svg><use href="#i-pin"/></svg><small>${tr('d_loc')}</small><b>${x.loc}</b></div></div></div>
+  <nav class="tabs">${tabs.map(t=>`<a href="#${t[0]}" onclick="document.getElementById('${t[0]}').scrollIntoView({behavior:'smooth'});return false">${t[1]}</a>`).join('')}</nav>
+  <div class="blk"><h2>${tr('d_over')}</h2><p style="color:#2b3a4f">${x.over}</p>${x.high?`<h2 style="margin-top:18px;font-size:17px">${tr('d_high')}</h2><div class="hl">${x.high.map(h=>`<span>✦ ${h}</span>`).join('')}</div>`:''}</div>
+  ${x.iti?`<div class="blk" id="it"><h2>${tr('d_iti')}</h2><ol class="tl">${x.iti.map((s,i)=>`<li data-n="${i+1}"><b>${s[0]}</b>${s[1]?`<p>${s[1]}</p>`:''}</li>`).join('')}</ol></div>`:''}
+  ${x.inc?`<div class="blk" id="in"><h2>${tr('d_inc')}</h2><div class="inc"><div><h4>${tr('inc')}</h4><ul>${x.inc.map(i=>`<li>${i}</li>`).join('')}</ul></div>${x.exc?`<div class="no"><h4>${tr('exc')}</h4><ul>${x.exc.map(i=>`<li>${i}</li>`).join('')}</ul></div>`:''}</div></div>`:''}
+  ${x.menu?`<div class="blk" id="mn"><h2>${tr('d_menu')}</h2><div class="menu">${x.menu.map(m=>`<div><b>${m[0]}</b><p>${m[1]}</p></div>`).join('')}</div></div>`:''}
+  ${x.notes?`<div class="blk" id="nt"><h2>${tr('d_notes')}</h2><ul class="notes">${x.notes.map(n=>`<li>${n}</li>`).join('')}</ul></div>`:''}
+  ${x.faq?`<div class="blk" id="fq"><h2>${tr('d_faq')}</h2><div style="display:flex;flex-direction:column;gap:10px">${x.faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('')}</div></div>`:''}
+  <div class="blk" id="rv"><h2>${tr('d_rev')}</h2><div class="revs" style="margin:0 -6px">${rr.map(revCard).join('')}</div></div>
+ </div><aside class="book" id="book">${bookHtml()}</aside></div>
+ <div class="sov" id="sov" onclick="closeSheet()"></div><div class="dbar"><div><small>${x.ask?'':tr('from')}</small><b>${x.ask?tr('ask'):rm(x.from)}</b></div><button class="btn btn-cta" onclick="openSheet()">${x.ask&&!x.opts.length?'WhatsApp':tr('sel')}</button></div>`;
+ bindBook();}
+function bindBook(){const b=$('#book');if(!b)return;
+ b.querySelectorAll('input[name=opt]').forEach(r=>r.onchange=()=>{st.opt=+r.value;st.qty={};D.opts[st.opt].tk.forEach((k,i)=>st.qty[i]=k.def||0);refreshBook()});
+ b.querySelectorAll('[data-a]').forEach(btn=>btn.onclick=()=>{const i=+btn.dataset.a;st.qty[i]=(st.qty[i]||0)+1;refreshBook()});
+ b.querySelectorAll('[data-m]').forEach(btn=>btn.onclick=()=>{const i=+btn.dataset.m,k=D.opts[st.opt].tk[i];st.qty[i]=Math.max(k.min||0,(st.qty[i]||0)-1);refreshBook()});
+ const d=$('#bDate');if(d)d.onchange=()=>{st.date=d.value;checkDate()};
+ const s=$('#bSlot');if(s)s.onchange=()=>st.slot=s.value;
+ const go=$('#bGo');if(go)go.onclick=book;}
+function refreshBook(){const sheet=$('#book').classList.contains('sheet');$('#book').innerHTML=bookHtml();bindBook();if(sheet)$('#book').classList.add('sheet')}
+function checkDate(){const w=$('#bWarn');if(!st.date){w.textContent=tr('b_need');w.style.display='block';return false}
+ if(D.mons&&[10,11,0,1].includes(new Date(st.date+'T00:00').getMonth())){w.textContent=tr('b_mons');w.style.display='block';return false}w.style.display='none';return true}
+function book(){if(!checkDate()){$('#bDate').focus();return}const o=D.opts[st.opt];const lines=o.tk.map((k,i)=>st.qty[i]?`- ${k.l} x${st.qty[i]}${k.p?' = '+rm(k.p*st.qty[i]):''}`:'').filter(Boolean);
+ if(!lines.length)return;
+ const msg=D.ask?`Hi AURORA BOAT! I would like to check the price and availability:\n\n*${D.t.en}*\nPackage: ${o.n}\nDate: ${st.date}\n${lines.join('\n')}\n\nName: `:`Hi AURORA BOAT! I would like to book:\n\n*${D.t.en}*\nPackage: ${o.n}${o.d?' ('+o.d+')':''}\nDate: ${st.date}${D.slots?'\nTime: '+st.slot:''}\n${lines.join('\n')}\n*Total: ${rm(total())}*\n\nName: `;
+ window.open(wa(msg),'_blank');}
+function openSheet(){if(D.ask&&!D.opts.length){window.open(wa('Hi AURORA BOAT! I am interested in the '+D.t.en+'. What is the price and availability?'),'_blank');return}$('#book').classList.add('sheet');$('#sov').classList.add('on')}
+function closeSheet(){const b=$('#book');if(b)b.classList.remove('sheet');const o=$('#sov');if(o)o.classList.remove('on')}
+function shareT(){const u=location.href;if(navigator.share)navigator.share({title:D.t.en,url:u}).catch(()=>{});else{navigator.clipboard&&navigator.clipboard.writeText(u);toast('Link copied')}}
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),1800)}
+
+/* i18n */
+function setLang(l){L=l;document.documentElement.lang=l==='ms'?'ms':'en';
+ $$('[data-t]').forEach(e=>{const v=T[l][e.dataset.t];if(typeof v==='string')e.textContent=v});
+ $$('[data-th]').forEach(e=>e.innerHTML=T[l][e.dataset.th]);
+ $$('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+ renderCats();renderGrid();renderFaq();renderSearch();renderPlan();
+ $('#fTours').innerHTML=TOURS.slice(0,7).map(x=>`<a href="#tour/${x.id}" onclick="openDetail('${x.id}');return false">${tt(x.t)}</a>`).join('');
+ if($('#detail').classList.contains('on'))renderDetail();
+ localStorage.setItem('aurox_lang',l);}
+$$('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+
+const waMsg='Hi AURORA BOAT! I would like to ask about your island trips.';
+['#waTop','#waCon','#waBar'].forEach(s=>$(s).href=wa(waMsg));
+window.addEventListener('scroll',()=>$('#top').classList.toggle('solid',scrollY>40),{passive:true});
+let io;function observe(){if(!io)io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{threshold:.08});$$('.rv-in:not(.vis)').forEach(e=>io.observe(e))}
+const d0=new Date();d0.setDate(d0.getDate()+1);$('#sDate').min=d0.toISOString().slice(0,10);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeSheet();closePlan();closeDetail()}});
+renderRevs();setLang(localStorage.getItem('aurox_lang')||'en');
+const m0=location.hash.match(/^#tour\/(.+)/);if(m0)openDetail(m0[1]);
+</script>
+</body>
+</html>
