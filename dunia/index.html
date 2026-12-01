@@ -89,6 +89,7 @@ a{color:inherit}
 <script type="module">
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
 const P = [
  {i:'explorer',t:'Explorer Langkawi',url:'https://explorerlangkawi.com',k:{en:'Tours, Langkawi',ms:'Pelancongan, Langkawi'},p:{en:'Tour booking site the owner runs himself, in English, Malay and Chinese.',ms:'Laman tempahan tour yang pemilik urus sendiri, dalam 3 bahasa.'}},
@@ -134,6 +135,7 @@ const scene = new THREE.Scene();
 const SKY = new THREE.Color('#14233a');
 scene.background = SKY;
 scene.fog = new THREE.Fog(SKY, 22, 60);
+const envMap = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
 const camera = new THREE.PerspectiveCamera(touch ? 62 : 52, innerWidth/innerHeight, 0.1, 200);
 
 // sky dome: deep navy above, warm flame glow at the horizon
@@ -226,14 +228,17 @@ P.forEach((p, n) => {
 // ---------- robot ----------
 let robot, mixer, actions = {}, current;
 const gl = new GLTFLoader(manager);
-gl.load('robot.glb', g => {
-  robot = g.scene; robot.scale.setScalar(0.5);
-  robot.traverse(o => { if (o.isMesh) { o.castShadow = true; } });
-  robot.position.set(0, 0.5, 0); robot.rotation.y = Math.PI; // face the visitor and wave first
+gl.load('xbot.glb', g => {
+  robot = g.scene; robot.scale.setScalar(1.18);
+  const shell = new THREE.MeshPhysicalMaterial({color:'#f2f5fa', metalness:.2, roughness:.28, clearcoat:1, clearcoatRoughness:.1, envMap, envMapIntensity:1.1});
+  const joint = new THREE.MeshStandardMaterial({color:'#ff5b1f', emissive:'#ff4a10', emissiveIntensity:1.8, metalness:.3, roughness:.35, envMap});
+  robot.traverse(o => { if (o.isMesh) { o.castShadow = true; o.material = /Joints/i.test(o.material.name) ? joint : shell; } });
+  robot.position.set(0, 0.5, 0); robot.rotation.y = Math.PI; // face the visitor first
   scene.add(robot);
   mixer = new THREE.AnimationMixer(robot);
   for (const c of g.animations) actions[c.name] = mixer.clipAction(c);
-  for (const n of ['Wave', 'Jump']) { actions[n].setLoop(THREE.LoopOnce); actions[n].clampWhenFinished = true; }
+  actions.Idle = actions.idle; actions.Walking = actions.walk; actions.Running = actions.run;
+  actions.Wave = actions.agree; actions.Wave.setLoop(THREE.LoopRepeat, 2); actions.Wave.clampWhenFinished = true;
   play('Idle');
   mixer.addEventListener('finished', () => play('Idle'));
 });
@@ -244,7 +249,7 @@ function play(n, d = 0.25) {
 
 // ---------- camera control ----------
 const portrait = innerHeight > innerWidth;
-let yaw = Math.PI, pitch = portrait ? 0.4 : 0.32, dist = portrait ? 12.5 : 8.5;
+let yaw = Math.PI, pitch = portrait ? 0.4 : 0.32, dist = portrait ? 9.5 : 6.8;
 let intro = reduce ? 1 : 0; // 0..1
 const target = new THREE.Vector3(0, 1.6, 0);
 function placeCamera(dt) {
@@ -267,7 +272,7 @@ addEventListener('keydown', e => {
   keys[e.code] = true;
   if (e.code === 'KeyE' || e.code === 'Enter') { if (nearest && !$('card').classList.contains('on')) openCard(nearest.p); }
   if (e.code === 'Escape') closeCard();
-  if (e.code === 'Space' && robot) { play('Jump', .1); e.preventDefault(); }
+  
 });
 addEventListener('keyup', e => keys[e.code] = false);
 
@@ -353,12 +358,12 @@ function tick() {
     if (keys.KeyD || keys.ArrowRight) ix += 1;
     ix += joy.x; iz += joy.y;
     const mag = Math.min(1, Math.hypot(ix, iz));
-    const busy = current === actions.Wave || current === actions.Jump;
+    const busy = current === actions.Wave;
     if (mag > 0.12 && intro >= 1) {
       fwd.set(-Math.sin(yaw), 0, -Math.cos(yaw)); right.set(Math.cos(yaw), 0, -Math.sin(yaw));
       mv.copy(fwd).multiplyScalar(-iz).addScaledVector(right, ix).normalize();
       const run = keys.ShiftLeft || keys.ShiftRight || (touch && mag > 0.85);
-      const sp = (run ? 6.5 : 3.4) * mag;
+      const sp = (run ? 6.2 : 2.6) * mag;
       robot.position.addScaledVector(mv, sp*dt);
       const rr = Math.hypot(robot.position.x, robot.position.z), lim = R - 1.6;
       if (rr > lim) { robot.position.x *= lim/rr; robot.position.z *= lim/rr; }
@@ -367,10 +372,10 @@ function tick() {
       const want = Math.atan2(mv.x, mv.z);
       let d = want - robot.rotation.y; d = Math.atan2(Math.sin(d), Math.cos(d));
       robot.rotation.y += d * Math.min(1, dt*10);
-      if (current !== actions.Jump) play(run ? 'Running' : 'Walking', .2);
+      play(run ? 'Running' : 'Walking', .2);
       if (!moved) { moved = true; hintTimer = 4; }
     } else if (!busy) play('Idle', .3);
-    target.lerp(new THREE.Vector3(robot.position.x, robot.position.y + 1.4, robot.position.z), Math.min(1, dt*6));
+    target.lerp(new THREE.Vector3(robot.position.x, robot.position.y + 1.5, robot.position.z), Math.min(1, dt*6));
     mixer.update(dt);
 
     // nearest screen in front of the robot
