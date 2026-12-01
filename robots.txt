@@ -3,4 +3,4 @@ Allow: /$
 Allow: /portfolio/
 Disallow: /
 
-Sitemap: https://hasfiwebdesign.github.io/sitemap.xml
+Sitemap: https://hasfiwebdesign.com/sitemap.xml
