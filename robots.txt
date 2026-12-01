@@ -10,6 +10,8 @@ Disallow: /
 User-agent: *
 Allow: /$
 Allow: /portfolio/
+Allow: /dunia/
+Allow: /aset-hwd/
 Disallow: /
 
 Sitemap: https://hasfiwebdesign.com/sitemap.xml
