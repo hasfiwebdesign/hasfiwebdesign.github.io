@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Nizzman WZS · Pasukan Juara AIA Public Takaful</title>
+<meta name="description" content="Nizzman WZS, pasukan juara AIA Public Takaful diketuai Wan Zarith Sofia. Kad perubatan, hibah dan pelan sakit kritikal mengikut bajet anda.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#17130F;       /* hitam gaun, sedikit perang */
+  --ink2:#221C16;
+  --gold:#C8A464;      /* emas champagne gaun */
+  --gold-lt:#E6CF9C;
+  --ivory:#F4EFE6;
+  --mute:#A89C8A;
+  --red:#D31145;       /* merah Evo-X / AIA */
+  --serif:"Bodoni Moda",Didot,"Times New Roman",serif;
+  --sans:"Jost","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--ivory);font:300 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold-lt);outline-offset:3px}
+.wrap{width:min(1180px,92vw);margin:auto}
+.serif{font-family:var(--serif)}
+
+/* ---------- header ---------- */
+header{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s}
+header.on{background:rgba(23,19,15,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(200,164,100,.18)}
+.nav{display:flex;align-items:center;gap:28px;height:76px}
+.nav img{height:30px;width:auto}
+.plate{background:var(--ivory);padding:7px 12px;display:inline-flex}
+.nav .brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.nav .brand span{font:500 13px/1.2 var(--sans);letter-spacing:.08em;color:var(--gold-lt)}
+.nav ul{display:flex;gap:26px;list-style:none;margin-left:auto}
+.nav ul a{text-decoration:none;font-size:15px;color:var(--ivory);opacity:.85}
+.nav ul a:hover{opacity:1;color:var(--gold-lt)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border:1px solid var(--gold);color:var(--ink);background:var(--gold);font:500 15px var(--sans);text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:var(--gold-lt)}
+.btn.ghost{background:transparent;color:var(--gold-lt)}
+.btn.ghost:hover{background:rgba(200,164,100,.12)}
+.nav .btn{padding:10px 18px;font-size:14px}
+@media(max-width:900px){.nav ul{display:none}.nav .btn{margin-left:auto}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100svh;display:grid;align-items:center;overflow:hidden;padding:110px 0 70px}
+.fan{position:absolute;right:-12vw;top:50%;width:min(1100px,110vw);aspect-ratio:1;transform:translateY(-50%);opacity:.55;pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;position:relative}
+.hero h1{font:400 clamp(42px,5.3vw,80px)/1 var(--serif);letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:var(--gold-lt)}
+.hero .lead{max-width:30em;margin:28px 0 36px;color:#D9D0C2;font-size:18px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.who{display:flex;align-items:center;gap:14px;margin-bottom:30px}
+.who img{width:52px;height:52px;border-radius:50%;border:1px solid var(--gold);object-fit:cover}
+.who b{display:block;font-weight:500;font-size:15px}
+.who small{color:var(--mute);font-size:14px}
+.arch{position:relative;justify-self:end;width:min(470px,100%)}
+.arch figure{aspect-ratio:4/5.2;border-radius:999px 999px 6px 6px;overflow:hidden;border:1px solid var(--gold);padding:10px;background:var(--ink)}
+.arch figure img{width:100%;height:100%;object-fit:cover;object-position:57% 40%;border-radius:999px 999px 2px 2px}
+.arch figcaption{position:absolute;left:-34px;bottom:46px;background:var(--ivory);color:var(--ink);padding:16px 20px;max-width:250px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.arch figcaption b{display:block;font:600 22px/1.1 var(--serif)}
+.arch figcaption span{font-size:13.5px;line-height:1.4;display:block;margin-top:4px}
+.arch figcaption i{display:block;width:28px;height:2px;background:var(--red);margin-bottom:10px}
+@media(max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;gap:40px}
+  .arch{justify-self:center;width:min(300px,78vw);order:-1}
+  .hero{padding-top:100px}
+  .arch figcaption{left:-10px}
+  .fan{right:-50vw;top:62%}
+}
+
+/* ---------- section base ---------- */
+section{padding:clamp(80px,11vw,140px) 0}
+.kick{color:var(--gold);font:400 italic 20px var(--serif);margin-bottom:14px}
+h2{font:400 clamp(34px,4.4vw,58px)/1.05 var(--serif);max-width:15em}
+.sub{color:#CFC5B5;max-width:36em;margin-top:18px}
+.rule{height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
+
+/* ---------- honour roll ---------- */
+.honour .grid{display:grid;grid-template-columns:1.25fr .75fr;gap:70px;align-items:start;margin-top:56px}
+.roll{list-style:none;border-top:1px solid rgba(200,164,100,.35)}
+.roll li{display:grid;grid-template-columns:84px 1fr;gap:22px;padding:24px 0;border-bottom:1px solid rgba(200,164,100,.35)}
+.roll .yr{font:500 30px/1 var(--serif);color:var(--gold)}
+.roll b{display:block;font:500 22px/1.25 var(--serif)}
+.roll span{color:var(--mute);font-size:15px}
+.roll .tag{display:inline-block;font:500 12px var(--sans);letter-spacing:.06em;color:var(--ink);background:var(--gold);padding:3px 9px;margin-bottom:8px}
+.honour .side img{width:100%;aspect-ratio:3/4;object-fit:cover;border:1px solid rgba(200,164,100,.4)}
+.honour .side p{font:italic 17px/1.5 var(--serif);color:#D9D0C2;margin-top:16px}
+@media(max-width:900px){.honour .grid{grid-template-columns:1fr;gap:40px}.honour .side{max-width:380px}}
+
+/* ---------- gala strip ---------- */
+.gala{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;padding:0 10px}
+.gala button{border:0;padding:0;background:none;cursor:zoom-in;overflow:hidden}
+.gala img{width:100%;aspect-ratio:3/4;object-fit:cover;filter:saturate(.95);transition:transform .6s}
+.gala button:hover img{transform:scale(1.04)}
+@media(max-width:800px){.gala{grid-template-columns:repeat(5,64vw);overflow-x:auto;scroll-snap-type:x mandatory}.gala button{scroll-snap-align:start}}
+
+/* ---------- plans (ivory) ---------- */
+.plans{background:var(--ivory);color:var(--ink)}
+.plans .kick{color:#8C6A2F}
+.plans .sub{color:#5A5046}
+.plist{margin-top:56px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #CDBF9F}
+.plist button{all:unset;cursor:pointer;padding:34px 26px 34px 0;border-bottom:1px solid #CDBF9F;display:flex;flex-direction:column;gap:12px}
+.plist button+button{padding-left:26px;border-left:1px solid #CDBF9F}
+.plist h3{font:500 27px/1.1 var(--serif)}
+.plist p{color:#5A5046;font-size:16px}
+.plist .go{margin-top:auto;font-weight:500;font-size:15px;color:#8C6A2F}
+.plist button:hover h3,.plist button:focus-visible h3{color:var(--red)}
+@media(max-width:900px){.plist{grid-template-columns:1fr 1fr}.plist button:nth-child(3){padding-left:0;border-left:0}}
+@media(max-width:560px){.plist{grid-template-columns:1fr}.plist button{padding-left:0!important;border-left:0!important}}
+
+/* ---------- claims ledger ---------- */
+.ledger{margin-top:56px;display:grid;grid-template-columns:1fr 1fr;gap:0 70px}
+.ledger button{all:unset;cursor:zoom-in;display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:18px;padding:22px 0;border-bottom:1px solid rgba(200,164,100,.35)}
+.ledger .amt{font:500 clamp(26px,2.6vw,36px)/1 var(--serif);color:var(--gold-lt);text-align:right}
+.ledger b{font-weight:500;display:block}
+.ledger span{color:var(--mute);font-size:15px}
+.note{color:var(--mute);font-size:14px;margin-top:26px;max-width:46em}
+@media(max-width:800px){.ledger{grid-template-columns:1fr}}
+
+/* ---------- team ---------- */
+.team .grid{margin-top:56px;display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:40px 26px}
+.mem{text-align:center}
+.mem .ph{aspect-ratio:4/5;border-radius:999px 999px 4px 4px;overflow:hidden;border:1px solid rgba(200,164,100,.55);padding:6px;margin-bottom:16px}
+.mem .ph img{width:100%;height:100%;object-fit:cover;border-radius:999px 999px 2px 2px}
+.mem b{display:block;font:500 18px/1.25 var(--serif)}
+.mem span{display:block;color:var(--mute);font-size:14px;margin:4px 0 10px}
+.mem a{font-size:14px;color:var(--gold-lt);text-decoration:none;border-bottom:1px solid rgba(200,164,100,.5)}
+.mem.lead .ph{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+
+/* ---------- career ---------- */
+.career{position:relative;padding:0;min-height:640px;display:grid;align-items:end}
+.career img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;filter:saturate(.25) sepia(.35) brightness(.8)}
+.career::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(23,19,15,.96) 18%,rgba(23,19,15,.55) 55%,rgba(23,19,15,.25))}
+.career .wrap{position:relative;z-index:1;padding:120px 0 90px}
+.career ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin:40px 0 40px;max-width:900px}
+.career li{border-top:1px solid var(--gold);padding-top:16px;color:#D9D0C2;font-size:16px}
+.career li b{display:block;color:var(--ivory);font:500 20px var(--serif);margin-bottom:6px}
+@media(max-width:800px){.career ul{grid-template-columns:1fr}}
+
+/* ---------- quote ---------- */
+.quote .box{margin-top:50px;display:grid;grid-template-columns:.9fr 1.1fr;gap:60px}
+.quote ol{list-style:none;counter-reset:s}
+.quote ol li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;padding:16px 0;border-bottom:1px solid rgba(200,164,100,.3);color:#D9D0C2}
+.quote ol li::before{content:counter(s);font:500 26px/1 var(--serif);color:var(--gold)}
+form{display:grid;gap:22px}
+fieldset{border:0}
+legend,label{display:block;font-size:14px;color:var(--gold-lt);margin-bottom:10px;letter-spacing:.02em}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips input{position:absolute;opacity:0}
+.chips label{margin:0;padding:10px 16px;border:1px solid rgba(200,164,100,.5);color:var(--ivory);cursor:pointer;font-size:15px}
+.chips input:checked+label{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+.chips input:focus-visible+label{outline:2px solid var(--gold-lt);outline-offset:2px}
+select,input[type=text],input[type=number]{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(200,164,100,.6);color:var(--ivory);font:300 17px var(--sans);padding:10px 2px}
+select option{color:#111}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.err{color:#FF9DB4;font-size:14px;min-height:20px}
+@media(max-width:860px){.quote .box{grid-template-columns:1fr}.two{grid-template-columns:1fr}}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid rgba(200,164,100,.25);padding:50px 0 90px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;gap:30px;flex-wrap:wrap;justify-content:space-between}
+footer img{height:30px;width:auto;margin-bottom:12px}
+
+/* ---------- WA float + lightbox ---------- */
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.35)}
+.lb{position:fixed;inset:0;z-index:40;background:rgba(10,8,6,.94);display:none;place-items:center;padding:4vh 4vw}
+.lb.on{display:grid}
+.lb img{max-height:88vh;width:auto;border:1px solid var(--gold)}
+.lb button{position:absolute;top:18px;right:22px;background:none;border:1px solid var(--gold);color:var(--gold-lt);font:400 15px var(--sans);padding:8px 14px;cursor:pointer}
+
+/* reveal (satu sahaja: hero) */
+.hero .in{opacity:0;transform:translateY(14px);animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
+.hero .in:nth-child(2){animation-delay:.12s}.hero .in:nth-child(3){animation-delay:.24s}.hero .in:nth-child(4){animation-delay:.36s}
+.fan line{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 2.4s .2s ease forwards}
+@keyframes up{to{opacity:1;transform:none}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.hero .in,.fan line{animation:none;opacity:1;transform:none;stroke-dashoffset:0}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header id="hd">
+  <div class="wrap nav">
+    <a class="brand plate" href="#top" aria-label="Nizzman WZS, ke atas"><img src="img/logo.webp" alt="Evo-X Nizzman WZS" width="81" height="30"></a>
+    <ul>
+      <li><a href="#anugerah">Anugerah</a></li>
+      <li><a href="#pelan">Pelan</a></li>
+      <li><a href="#claim">Claim</a></li>
+      <li><a href="#pasukan">Pasukan</a></li>
+      <li><a href="#kerjaya">Kerjaya</a></li>
+    </ul>
+    <a class="btn" href="#sebut">Sebut harga</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <svg class="fan" viewBox="0 0 1000 1000" aria-hidden="true">
+    <g stroke="#C8A464" stroke-width="1" fill="none" id="fanlines"></g>
+  </svg>
+  <div class="wrap">
+    <div>
+      <div class="who in"><img src="img/sofia.webp" alt="" width="52" height="52"><div><b>Wan Zarith Sofia</b><small>Ketua pasukan · AIA Public Takaful</small></div></div>
+      <h1 class="in">Pasukan juara.<br><em>Keluarga</em> terlindung.</h1>
+      <p class="lead in">Nizzman WZS ialah pasukan 30 perunding AIA Public Takaful, diketuai Champion Top Life Planner Mega District 2025. Kami bantu anda memilih kad perubatan, hibah dan pelan sakit kritikal yang sepadan dengan bajet.</p>
+      <div class="cta in"><a class="btn" href="#sebut">Dapatkan sebut harga</a><a class="btn ghost" href="#kerjaya">Sertai pasukan</a></div>
+    </div>
+    <div class="arch">
+      <figure><img src="img/w-champion.webp" srcset="img/w-champion-s.webp 800w, img/w-champion.webp 1800w" sizes="(max-width:900px) 88vw, 470px" alt="Wan Zarith Sofia menerima anugerah Champion Top Life Planner Mega District 2025 di pentas Evo-X"></figure>
+      <figcaption><i></i><b>Champion 2025</b><span>Top Life Planner Mega District · Evo-X Annual Award</span></figcaption>
+    </div>
+  </div>
+</section>
+
+<section class="honour" id="anugerah">
+  <div class="wrap">
+    <p class="kick">Senarai kehormatan</p>
+    <h2>Diiktiraf di pentas AIA, tahun demi tahun.</h2>
+    <div class="grid">
+      <ol class="roll">
+        <li><span class="yr">2025</span><div><span class="tag">CHAMPION</span><b>Top Life Planner Mega District</b><span>Wan Zarith Sofia · Evo-X Annual Award</span></div></li>
+        <li><span class="yr">2025</span><div><span class="tag">CHAMPION</span><b>Top Producer</b><span>Wan Zarith Sofia · Annual Award Night</span></div></li>
+        <li><span class="yr">2025</span><div><span class="tag">CHAMPION</span><b>Top Manager</b><span>Muhammad Nizam Kamarol Zaman · Annual Award Night</span></div></li>
+        <li><span class="yr">2026</span><div><span class="tag">1ST RUNNER UP</span><b>Top Introducer &amp; Recruiter</b><span>Wan Zarith Sofia · Takaful Premier Conference</span></div></li>
+        <li><span class="yr">2026</span><div><span class="tag">TOP HEALTH PRODUCER</span><b>AIA Agency Health Summit, Bangkok</b><span>Mohammad Syazwan Hilmi</span></div></li>
+      </ol>
+      <div class="side">
+        <img src="img/w-trofi-evox-s.webp" alt="Trofi Champion Top Life Planner Mega District 2025 milik Wan Zarith Sofia" loading="lazy" width="600" height="800">
+        <p>"Setiap trofi ini bermula dengan satu keluarga yang kami bantu."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gala" aria-label="Galeri pencapaian">
+  <button data-full="img/w-awardnight-s.webp"><img src="img/w-awardnight-s.webp" alt="Annual Award Night 2025, banner Champion Top Manager dan Top Producer" loading="lazy" width="600" height="800"></button>
+  <button data-full="img/w-leaders-s.webp"><img src="img/w-leaders-s.webp" alt="Pasukan di Leaders Conference 2026, Vietnam" loading="lazy" width="600" height="800"></button>
+  <button data-full="img/w-trofi-berkat-s.webp"><img src="img/w-trofi-berkat-s.webp" alt="Trofi 1st Runner Up 2026, Takaful Premier Conference" loading="lazy" width="600" height="800"></button>
+  <button data-full="img/w-summit-s.webp"><img src="img/w-summit-s.webp" alt="AIA Agency Health Summit 2026, Bangkok" loading="lazy" width="600" height="800"></button>
+  <button data-full="img/w-graduan-s.webp"><img src="img/w-graduan-s.webp" alt="Graduan Emerging Leader's Course" loading="lazy" width="600" height="800"></button>
+</div>
+
+<section class="plans" id="pelan">
+  <div class="wrap">
+    <p class="kick">Perlindungan</p>
+    <h2>Satu pelan untuk setiap fasa kehidupan.</h2>
+    <p class="sub">Tekan pelan untuk memilihnya terus dalam borang sebut harga.</p>
+    <div class="plist">
+      <button data-plan="Kad perubatan"><h3>Kad perubatan</h3><p>Bil hospital dibayar terus mengikut had pelan. Tiada pendahuluan wang tunai.</p><span class="go">Pilih pelan ini</span></button>
+      <button data-plan="Hibah"><h3>Hibah</h3><p>Wang tunai terus kepada penama, tanpa menunggu proses faraid.</p><span class="go">Pilih pelan ini</span></button>
+      <button data-plan="Sakit kritikal"><h3>Sakit kritikal</h3><p>Wang tunai apabila didiagnosis, untuk rawatan dan perbelanjaan harian.</p><span class="go">Pilih pelan ini</span></button>
+      <button data-plan="Semak polisi"><h3>Semak polisi</h3><p>Sudah ada polisi? Kami semak sama ada perlindungannya masih mencukupi.</p><span class="go">Pilih pelan ini</span></button>
+    </div>
+  </div>
+</section>
+
+<section id="claim">
+  <div class="wrap">
+    <p class="kick">Bukti, bukan janji</p>
+    <h2>Bila diperlukan, claim dibayar.</h2>
+    <p class="sub">Sebahagian daripada claim pelanggan Nizzman WZS yang telah diluluskan AIA Public Takaful. Tekan untuk lihat poster.</p>
+    <div class="ledger">
+      <button data-full="img/c-hibah-s.webp"><div><b>Pampasan hibah</b><span>Sakit kritikal</span></div><span class="amt">RM50,263</span></button>
+      <button data-full="img/c-kritikal-s.webp"><div><b>Sakit kritikal</b><span>Kanser dan strok</span></div><span class="amt">RM50,000</span></button>
+      <button data-full="img/c-kanser-s.webp"><div><b>Kad perubatan</b><span>Kanser · KPJ Seremban</span></div><span class="amt">RM34,302</span></button>
+      <button data-full="img/c-apendiks-s.webp"><div><b>Kad perubatan</b><span>Apendiks · Columbia Asia Iskandar Puteri</span></div><span class="amt">RM31,034</span></button>
+      <button data-full="img/c-kemalangan-s.webp"><div><b>Kad perubatan</b><span>Kemalangan · Singapore General Hospital</span></div><span class="amt">RM21,244</span></button>
+      <button data-full="img/c-apendisitis-s.webp"><div><b>Kad perubatan</b><span>Apendisitis · Subang Jaya Medical Centre</span></div><span class="amt">RM19,325</span></button>
+    </div>
+    <p class="note">Maklumat peribadi pelanggan tidak dipaparkan. Kelulusan claim tertakluk kepada terma polisi masing-masing.</p>
+  </div>
+</section>
+
+<section class="team" id="pasukan">
+  <div class="wrap">
+    <p class="kick">Pasukan kami</p>
+    <h2>Perunding di negeri anda.</h2>
+    <p class="sub">Pilih perunding dan hubungi terus melalui WhatsApp, atau biar pasukan memadankan anda mengikut negeri.</p>
+    <div class="grid" id="team"></div>
+  </div>
+</section>
+
+<section class="career" id="kerjaya">
+  <img class="bg" src="img/w-leaders.webp" alt="" loading="lazy">
+  <div class="wrap">
+    <p class="kick">Peluang kerjaya</p>
+    <h2>Pentas seterusnya milik anda.</h2>
+    <ul>
+      <li><b>Dibimbing juara</b>Belajar terus daripada ketua pasukan yang memenangi Champion 2025.</li>
+      <li><b>Waktu anda sendiri</b>Sepenuh masa atau separuh masa, sesuai untuk pekerja dan suri rumah.</li>
+      <li><b>Pengiktirafan sebenar</b>Persidangan, anugerah dan lawatan luar negara bersama AIA.</li>
+    </ul>
+    <a class="btn" id="rekrut" href="#">Tanya tentang kerjaya</a>
+  </div>
+</section>
+
+<section class="quote" id="sebut">
+  <div class="wrap">
+    <p class="kick">Sebut harga percuma</p>
+    <h2>Tiga langkah, terus ke WhatsApp.</h2>
+    <div class="box">
+      <ol>
+        <li>Pilih pelan yang anda cari.</li>
+        <li>Isi umur, bajet dan negeri.</li>
+        <li>Perunding di negeri anda menghantar cadangan melalui WhatsApp.</li>
+      </ol>
+      <form id="f" novalidate>
+        <fieldset>
+          <legend>Pelan (boleh pilih lebih daripada satu)</legend>
+          <div class="chips" id="plans">
+            <input type="checkbox" id="p1" value="Kad perubatan"><label for="p1">Kad perubatan</label>
+            <input type="checkbox" id="p2" value="Hibah"><label for="p2">Hibah</label>
+            <input type="checkbox" id="p3" value="Sakit kritikal"><label for="p3">Sakit kritikal</label>
+            <input type="checkbox" id="p4" value="Semak polisi"><label for="p4">Semak polisi</label>
+          </div>
+        </fieldset>
+        <div class="two">
+          <div><label for="umur">Umur</label><input type="number" id="umur" min="0" max="80" inputmode="numeric"></div>
+          <div><label for="bajet">Bajet sebulan</label><select id="bajet"><option value="">Pilih</option><option>Kurang daripada RM150</option><option>RM150–RM300</option><option>RM300–RM500</option><option>Lebih daripada RM500</option></select></div>
+        </div>
+        <div class="two">
+          <div><label for="negeri">Negeri</label><select id="negeri"><option value="">Pilih</option><option>Kuala Lumpur</option><option>Selangor</option><option>Johor</option><option>Kedah</option><option>Kelantan</option><option>Melaka</option><option>Negeri Sembilan</option><option>Pahang</option><option>Perak</option><option>Perlis</option><option>Pulau Pinang</option><option>Sabah</option><option>Sarawak</option><option>Terengganu</option></select></div>
+          <div><label for="nama">Nama anda</label><input type="text" id="nama" autocomplete="name"></div>
+        </div>
+        <p class="err" id="err" role="alert"></p>
+        <div><button class="btn" type="submit">Hantar ke WhatsApp</button></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><span class="plate" style="margin-bottom:14px"><img style="margin:0" src="img/logo.webp" alt="Evo-X Nizzman WZS" width="82" height="30"></span><br>Nizzman WZS · Perunding AIA Public Takaful Berhad<br>No. 39-2, Jalan Tukul N 15/N, Seksyen 15, 40200 Shah Alam</div>
+    <div>Semua pelan patuh syariah dan tertakluk kepada terma polisi.<br>© 2026 Nizzman WZS</div>
+  </div>
+</footer>
+
+<a class="wa" id="waf" href="#" aria-label="WhatsApp Nizzman WZS"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.3.4c.1.2.6 1 1.3 1.6.9.8 1.6 1 1.9 1.1.2.1.4.1.5-.1l.7-.9c.2-.2.3-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.4z"/></svg></a>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Gambar penuh"><button id="lbx">Tutup</button><img alt=""></div>
+
+<script>
+var WA='60109535105';
+var team=[['Wan Zarith Sofia','Ketua pasukan · KL','img/sofia.webp'],['Nurul Syafinaz Binti Mohd Amin','Puncak Alam, Selangor','img/a1.webp','60102725213'],['Nurul Atikah Binti Amir Hussin','USJ Subang Jaya, Selangor','img/a2.webp','60143779684'],['Nurul Syafira Binti Othman','Putrajaya','img/a3.webp'],['Mohammad Syazwan Hilmi','Sabah & Sarawak','img/a4.webp'],['Noor Fairuz Binti Abdul Rashid','Pulau Pinang & Kedah','img/a5.webp','60148847675'],['Nurfarizah Binti Uda','Kota Kinabalu, Sabah','img/a6.webp','60106540202'],['Nurul Izzati Binti Mohd Yusri','Sungai Buloh, Selangor','img/a7.webp','601169665880'],['Nor Saadah Binti Hussain','Kota Bharu, Kelantan','img/a8.webp'],['Azi Wajjiha','Sarawak','img/a9.webp'],['Olinah','Kota Kinabalu, Sabah','img/a10.webp','60168046630'],['Farid Kassim','Kota Kinabalu, Sabah','img/a11.webp'],['Carolin Justin','Beaufort, Sabah','img/a12.webp','60165861943'],['Sitti Azriah Binti Abdul Hamit','Tawau, Sabah','img/a13.webp']];
+function wa(n,t){return 'https://wa.me/'+n+'?text='+encodeURIComponent(t)}
+var g=document.getElementById('team');
+team.forEach(function(m,i){
+  var d=document.createElement('div');d.className='mem'+(i?'':' lead');
+  var num=m[3]||WA,msg='Salam '+m[0].split(' ')[0]+', saya dapat nombor daripada laman web Nizzman WZS. Saya ingin bertanya tentang pelan perlindungan.';
+  d.innerHTML='<div class="ph"><img loading="lazy" width="336" height="336" alt="'+m[0]+'" src="'+m[2]+'"></div><b>'+m[0]+'</b><span>'+m[1]+'</span><a target="_blank" rel="noopener" href="'+wa(num,msg)+'">WhatsApp '+m[0].split(' ')[0]+'</a>';
+  g.appendChild(d);
+});
+document.getElementById('waf').href=wa(WA,'Salam Nizzman WZS, saya ingin bertanya tentang pelan perlindungan.');
+document.getElementById('rekrut').href=wa(WA,'Salam Puan Sofia, saya berminat untuk menyertai pasukan Nizzman WZS. Boleh saya tahu lebih lanjut?');
+
+/* kipas Art Deco ikut corak gaun Champion */
+var fl=document.getElementById('fanlines'),s='';
+for(var k=0;k<=36;k++){var a=Math.PI*(k/36),x=500+480*Math.cos(Math.PI+a),y=1000-480*Math.sin(a);s+='<line x1="500" y1="1000" x2="'+x.toFixed(1)+'" y2="'+y.toFixed(1)+'" style="animation-delay:'+(k*25)+'ms"/>'}
+[160,250,340,430].forEach(function(r){s+='<path d="M'+(500-r)+' 1000 A'+r+' '+r+' 0 0 1 '+(500+r)+' 1000" />'});
+fl.innerHTML=s;
+
+/* header */
+var hd=document.getElementById('hd');addEventListener('scroll',function(){hd.classList.toggle('on',scrollY>40)},{passive:true});
+
+/* pelan -> borang */
+document.querySelectorAll('.plist button').forEach(function(b){b.addEventListener('click',function(){
+  document.querySelectorAll('#plans input').forEach(function(c){if(c.value===b.dataset.plan)c.checked=true});
+  document.getElementById('sebut').scrollIntoView();setTimeout(function(){document.getElementById('umur').focus({preventScroll:true})},500);
+})});
+
+/* borang -> WA */
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  var p=[].slice.call(document.querySelectorAll('#plans input:checked')).map(function(c){return c.value});
+  var umur=document.getElementById('umur').value,bajet=document.getElementById('bajet').value,neg=document.getElementById('negeri').value,nama=document.getElementById('nama').value.trim(),err=document.getElementById('err');
+  if(!p.length){err.textContent='Pilih sekurang-kurangnya satu pelan.';return}
+  if(!neg){err.textContent='Pilih negeri anda supaya perunding terdekat boleh membantu.';return}
+  if(!nama){err.textContent='Isi nama anda.';document.getElementById('nama').focus();return}
+  err.textContent='';
+  var t='Salam Nizzman WZS, saya '+nama+'.\nPelan: '+p.join(', ')+'\nUmur: '+(umur||'-')+'\nBajet sebulan: '+(bajet||'-')+'\nNegeri: '+neg+'\nMohon sebut harga.';
+  window.open(wa(WA,t),'_blank','noopener');
+});
+
+/* lightbox */
+var lb=document.getElementById('lb'),li=lb.querySelector('img'),last;
+document.querySelectorAll('[data-full]').forEach(function(b){b.addEventListener('click',function(){last=b;li.src=b.dataset.full;li.alt=(b.querySelector('img')||{}).alt||'Poster claim';lb.classList.add('on');document.getElementById('lbx').focus()})});
+function shut(){lb.classList.remove('on');if(last)last.focus()}
+document.getElementById('lbx').addEventListener('click',shut);lb.addEventListener('click',function(e){if(e.target===lb)shut()});
+addEventListener('keydown',function(e){if(e.key==='Escape'&&lb.classList.contains('on'))shut()});
+</script>
+</body>
+</html>
