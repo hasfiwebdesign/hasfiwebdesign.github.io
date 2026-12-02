@@ -285,7 +285,7 @@ try{if(localStorage.getItem('L'+location.pathname)==='en')setL('en');else upd()}
 function go(){let n=0;ks.forEach(k=>{const ok=f.s==='*'||k.dataset.s===f.s;k.hidden=!ok;if(ok)n++});bil.textContent=T(n+' design dipaparkan',n+' designs shown')}
 cs.forEach(c=>c.addEventListener('click',()=>{cs.forEach(x=>x.setAttribute('aria-pressed',x===c));f.s=c.dataset.v;go()}));
 document.getElementById('kgrid').addEventListener('click',e=>{const b=e.target.closest('.kt');if(!b)return;const k=b.closest('.kp');const p=b.dataset.p;
-const m=T('Salam Maasya Ribbon's, saya nak tempah:\n\u2022 Design: '+b.dataset.n+' ('+k.dataset.s+')\n\u2022 Harga: '+(p?'RM'+p+' ':'tolong maklumkan')+'\n\u2022 Tarikh: \n\u2022 Lokasi: \nBoleh sahkan stok dan harga?','Hi Maasya Ribbon's, I would like to order:\n\u2022 Design: '+b.dataset.nen+' ('+k.dataset.sen+')\n\u2022 Price: '+(p?'RM'+p+' ':'please advise')+'\n\u2022 Date: \n\u2022 Location: \nCould you confirm stock and price?');
+const m=T('Salam Maasya Ribbon\'s, saya nak tempah:\n\u2022 Design: '+b.dataset.n+' ('+k.dataset.s+')\n\u2022 Harga: '+(p?'RM'+p+' ':'tolong maklumkan')+'\n\u2022 Tarikh: \n\u2022 Lokasi: \nBoleh sahkan stok dan harga?','Hi Maasya Ribbon\'s, I would like to order:\n\u2022 Design: '+b.dataset.nen+' ('+k.dataset.sen+')\n\u2022 Price: '+(p?'RM'+p+' ':'please advise')+'\n\u2022 Date: \n\u2022 Location: \nCould you confirm stock and price?');
 window.open('https://wa.me/60122795149?text='+encodeURIComponent(m),'_blank','noopener')});
 go();document.getElementById('lang')&&document.getElementById('lang').addEventListener('click',()=>setTimeout(go,0))})()</script>
 </body>
