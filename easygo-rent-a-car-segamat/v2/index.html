@@ -88,6 +88,19 @@ nav.top a{text-decoration:none;opacity:.85}nav.top a:hover{opacity:1}
 .pick{border:0;border-radius:11px;padding:14px;background:var(--ink);color:#fff;font-weight:800;font-size:15px;cursor:pointer}
 .pick:hover{background:var(--acc);color:var(--ink)}
 .note{color:var(--mut);font-size:13px;margin-top:16px}.mh{display:none;font-weight:700;color:var(--ink)}@media(max-width:600px){.mh{display:inline}}
+.usp{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.usp span{background:var(--card);border-radius:999px;padding:7px 13px;font-size:13px;font-weight:700}
+.usp span:before{content:"\2713";color:var(--acc);margin-right:6px;font-weight:900}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:14px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;border:0;border-radius:999px;padding:10px 16px;font-weight:700;font-size:14px;background:#eef0f3;color:var(--ink);cursor:pointer}
+.chip i{font-style:normal;opacity:.6;font-size:12px;margin-left:2px}.chip[aria-pressed=true]{background:var(--ink);color:#fff}
+.fleet{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.fc{background:var(--card);border-radius:14px;padding:14px 16px;display:flex;align-items:center;gap:12px;border:2px solid transparent}
+.fc:hover{border-color:var(--ink)}.fc .nm{flex:1;min-width:0}.fc b{display:block;font-size:15.5px;line-height:1.25}
+.fc small{color:var(--mut);font-size:12.5px;font-weight:600}.fc .pr{text-align:right;white-space:nowrap}
+.fc .pr strong{font:900 24px/1 'Barlow Condensed',sans-serif}.fc .pr small{display:block}.fc .tot{color:var(--ink);font-weight:800}
+.fc .pick{padding:10px 13px;font-size:13.5px;border-radius:10px}
+@media(max-width:900px){.fleet{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.fleet{grid-template-columns:minmax(0,1fr)}.fc{padding:12px 14px}}
 /* why */
 .why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .why div{background:var(--bg);border-radius:18px;padding:26px}
@@ -182,11 +195,19 @@ footer p{padding-top:24px}
 <section class="band"><b>Sewa senang.<br>Pandu tenang.</b><p>Kereta sewa Segamat oleh EASYGO Rent a Car.</p></section>
 
 <section class="sec" id="kereta"><div class="wrap">
- <p class="eye">Pilih kategori</p>
+ <p class="eye">48 kereta &middot; dari RM90 sehari</p>
  <h2>Kereta untuk <em>setiap perjalanan.</em></h2>
  <div class="sum" id="sum"><span id="sumt"></span><button type="button" id="ubah">Ubah tarikh</button></div>
- <div class="cars"><article class="car rv" data-car="Kecil (Perodua Axia / Myvi)"><div class="cv"><svg viewBox="0 0 160 66" aria-hidden="true"><g><path d="M18 52c0-8 4-14 12-16l14-12c4-3 8-4 13-4h34c6 0 10 2 14 6l12 12c8 1 15 5 17 12v8H18z"/><circle cx="44" cy="54" r="9"/><circle cx="118" cy="54" r="9"/></g></svg></div><h3>Kecil</h3><p class="mdl">Perodua Axia / Myvi <span>atau setaraf</span></p><ul class="spec"><li><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7z"/></svg>5 tempat</li><li><svg viewBox="0 0 24 24"><path d="M8 6V4h8v2h3a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zm2 0h4V5h-4z"/></svg>2 beg</li><li><svg viewBox="0 0 24 24"><path d="M6 3h3v7h2V3h2v7h2V3h3v9h-6v9h-3v-9H6z"/></svg>Auto</li></ul><p class="ds">Jimat minyak, senang parkir dalam bandar.</p><button class="pick" type="button">Tempah kereta kecil</button></article><article class="car rv" data-car="Sedan (Bezza / Saga / City)"><div class="cv"><svg viewBox="0 0 160 66" aria-hidden="true"><g><path d="M10 52c0-6 4-11 11-12l22-12c5-3 10-4 16-4h28c6 0 11 2 15 6l12 10c14 1 24 4 26 10v8H10z"/><circle cx="44" cy="54" r="9"/><circle cx="118" cy="54" r="9"/></g></svg></div><h3>Sedan</h3><p class="mdl">Bezza / Saga / City <span>atau setaraf</span></p><ul class="spec"><li><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7z"/></svg>5 tempat</li><li><svg viewBox="0 0 24 24"><path d="M8 6V4h8v2h3a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zm2 0h4V5h-4z"/></svg>3 beg</li><li><svg viewBox="0 0 24 24"><path d="M6 3h3v7h2V3h2v7h2V3h3v9h-6v9h-3v-9H6z"/></svg>Auto</li></ul><p class="ds">Selesa untuk perjalanan jauh dan urusan kerja.</p><button class="pick" type="button">Tempah sedan</button></article><article class="car rv" data-car="MPV 7 tempat (Alza / Aruz)"><div class="cv"><svg viewBox="0 0 160 66" aria-hidden="true"><g><path d="M12 52c0-7 3-12 10-14l14-16c4-4 8-6 14-6h56c7 0 11 3 14 8l10 14c6 2 10 6 10 12v8H12z"/><circle cx="44" cy="54" r="9"/><circle cx="118" cy="54" r="9"/></g></svg></div><h3>MPV 7 tempat</h3><p class="mdl">Alza / Aruz <span>atau setaraf</span></p><ul class="spec"><li><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7z"/></svg>7 tempat</li><li><svg viewBox="0 0 24 24"><path d="M8 6V4h8v2h3a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zm2 0h4V5h-4z"/></svg>2 beg</li><li><svg viewBox="0 0 24 24"><path d="M6 3h3v7h2V3h2v7h2V3h3v9h-6v9h-3v-9H6z"/></svg>Auto</li></ul><p class="ds">Satu keluarga, satu kereta.</p><button class="pick" type="button">Tempah MPV</button></article><article class="car rv" data-car="SUV (Ativa / X50)"><div class="cv"><svg viewBox="0 0 160 66" aria-hidden="true"><g><path d="M12 52V40c0-4 3-7 7-8l16-14c3-3 7-4 11-4h58c5 0 8 2 11 5l12 13c7 1 13 5 13 11v9H12z"/><circle cx="44" cy="54" r="9"/><circle cx="118" cy="54" r="9"/></g></svg></div><h3>SUV</h3><p class="mdl">Ativa / X50 <span>atau setaraf</span></p><ul class="spec"><li><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7z"/></svg>5 tempat</li><li><svg viewBox="0 0 24 24"><path d="M8 6V4h8v2h3a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zm2 0h4V5h-4z"/></svg>3 beg</li><li><svg viewBox="0 0 24 24"><path d="M6 3h3v7h2V3h2v7h2V3h3v9h-6v9h-3v-9H6z"/></svg>Auto</li></ul><p class="ds">Tinggi dan lapang, sesuai jalan kampung.</p><button class="pick" type="button">Tempah SUV</button></article><article class="car rv" data-car="Van (Starex / Hiace)"><div class="cv"><svg viewBox="0 0 160 66" aria-hidden="true"><g><path d="M8 52V24c0-6 4-10 10-10h96c5 0 9 2 12 6l14 18c4 2 6 6 6 10v10H8z"/><circle cx="44" cy="54" r="9"/><circle cx="122" cy="54" r="9"/></g></svg></div><h3>Van</h3><p class="mdl">Starex / Hiace <span>atau setaraf</span></p><ul class="spec"><li><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7z"/></svg>10+ tempat</li><li><svg viewBox="0 0 24 24"><path d="M8 6V4h8v2h3a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zm2 0h4V5h-4z"/></svg>4 beg</li><li><svg viewBox="0 0 24 24"><path d="M6 3h3v7h2V3h2v7h2V3h3v9h-6v9h-3v-9H6z"/></svg>Auto</li></ul><p class="ds">Rombongan, kenduri dan percutian berkumpulan.</p><button class="pick" type="button">Tempah van</button></article><article class="car rv" data-car="Belum pasti, mohon cadangan"><div class="cv"><svg viewBox="0 0 160 66" aria-hidden="true"><g><path d="M14 52c0-7 4-12 11-14l16-14c4-3 8-4 13-4h44c6 0 10 2 14 6l12 12c9 1 16 6 16 14v6H14z"/><circle cx="44" cy="54" r="9"/><circle cx="118" cy="54" r="9"/></g></svg></div><h3>Belum pasti</h3><p class="mdl">Kami cadangkan <span>ikut bajet anda</span></p><p class="ds">Beritahu bilangan penumpang, kami pilihkan.</p><button class="pick" type="button">Tempah & minta cadangan</button></article></div>
- <p class="note"><span class="mh">Leret untuk kategori lain &rarr; </span>Model ialah contoh dalam kategori. Kereta yang ada dan harga penuh disahkan melalui WhatsApp.</p>
+ <div class="usp"><span>Unlimited mileage</span><span>Deposit rendah</span><span>Tiada caj tersembunyi</span><span>Hantar seluruh Malaysia</span><span>Refund deposit 3 hari</span><span>Ada servis pemandu</span></div>
+ <div class="chips" role="group" aria-label="Kategori">
+  <button type="button" class="chip" data-c="all" aria-pressed="true">Semua <i id="n-all"></i></button>
+  <button type="button" class="chip" data-c="eko" aria-pressed="false">Ekonomi &amp; Sedan <i id="n-eko"></i></button>
+  <button type="button" class="chip" data-c="mpv" aria-pressed="false">MPV &amp; 7 tempat <i id="n-mpv"></i></button>
+  <button type="button" class="chip" data-c="suv" aria-pressed="false">SUV &amp; 4x4 <i id="n-suv"></i></button>
+  <button type="button" class="chip" data-c="mewah" aria-pressed="false">Premium &amp; VIP <i id="n-mewah"></i></button>
+ </div>
+ <div class="fleet" id="fleet"></div>
+ <p class="note">Harga sewa sehari. Kereta yang ada untuk tarikh tuan disahkan melalui WhatsApp.</p>
 </div></section>
 
 <section class="sec alt"><div class="wrap">
@@ -220,7 +241,7 @@ footer p{padding-top:24px}
  <h2>Tiga langkah. <em>Satu WhatsApp.</em></h2>
  <div class="steps">
   <div class="rv"><span class="k">1</span><b>Pilih lokasi &amp; tarikh</b><p>Isi kotak tempahan di atas, kemudian pilih kategori kereta.</p></div>
-  <div class="rv"><span class="k">2</span><b>Kami sahkan</b><p>Kami balas di WhatsApp dengan kereta yang ada dan harga penuh.</p></div>
+  <div class="rv"><span class="k">2</span><b>Kami sahkan</b><p>Kami balas di WhatsApp dan sahkan kereta yang ada.</p></div>
   <div class="rv"><span class="k">3</span><b>Ambil kunci</b><p>Bawa kad pengenalan dan lesen memandu yang sah. Selamat memandu.</p></div>
  </div>
 </div></section>
@@ -236,7 +257,7 @@ Lot 601, Batu 2, Jalan Buloh Kasap, Kampung Tangga Batu, 85000 Segamat, Johor Da
 <section class="sec" id="soalan"><div class="wrap" style="max-width:860px">
  <p class="eye">Soalan lazim</p>
  <h2>Sebelum anda <em>tempah.</em></h2>
- <details><summary>Dokumen apa yang perlu dibawa?</summary><p>Kad pengenalan (atau pasport) dan lesen memandu yang masih sah.</p></details><details><summary>Berapa harga sewa sehari?</summary><p>Harga ikut jenis kereta dan tempoh sewa. Isi borang tempahan, kami balas harga penuh melalui WhatsApp.</p></details><details><summary>Ada deposit?</summary><p>Deposit ikut jenis kereta dan tempoh sewa. Butiran disahkan semasa tempahan melalui WhatsApp.</p></details><details><summary>Boleh hantar kereta ke rumah atau hotel?</summary><p>Boleh dibincang. Pilih &quot;Hantar ke rumah / hotel&quot; dalam borang dan nyatakan lokasi dalam WhatsApp.</p></details>
+ <details><summary>Dokumen apa yang perlu dibawa?</summary><p>Kad pengenalan (atau pasport) dan lesen memandu yang masih sah.</p></details><details><summary>Berapa harga sewa sehari?</summary><p>Bermula RM90 sehari (Proton Saga / Persona) hingga RM1,200 (Toyota Alphard). Pilih tarikh, harga anggaran terus dikira di laman ini.</p></details><details><summary>Ada deposit?</summary><p>Deposit ikut jenis kereta dan tempoh sewa. Butiran disahkan semasa tempahan melalui WhatsApp.</p></details><details><summary>Boleh hantar kereta ke rumah atau hotel?</summary><p>Boleh dibincang. Pilih &quot;Hantar ke rumah / hotel&quot; dalam borang dan nyatakan lokasi dalam WhatsApp.</p></details>
 </div></section>
 
 <section class="final">
@@ -269,17 +290,29 @@ Lot 601, Batu 2, Jalan Buloh Kasap, Kampung Tangga Batu, 85000 Segamat, Johor Da
   var k=hari();if(k<=0){er.textContent='Tarikh dan masa pulang mesti selepas masa ambil.';return false}
   er.textContent='';return true}
  function ringkas(){var k=Math.ceil(hari());return f(d1.value)+' '+t1.value+' &rarr; '+f(d2.value)+' '+t2.value+' &middot; <b>'+k+' hari</b> &middot; '+$('lc').value}
+ var CARS=[["Proton Saga FLX",90,"eko",5],["Proton Persona",90,"eko",5],["Proton Iriz",100,"eko",5],["Perodua Axia",100,"eko",5],["Proton Saga CVT",120,"eko",5],["Proton Persona CVT",120,"eko",5],["Nissan Almera Nismo",120,"eko",5],["Perodua Axia G / X (2024)",120,"eko",5],["Perodua Myvi Icon",120,"eko",5],["Perodua Bezza",130,"eko",5],["Honda City",130,"eko",5],["Perodua Myvi G3",140,"eko",5],["Proton Saga MC (2026)",150,"eko",5],["Toyota Vios G",160,"eko",5],["Honda City V",160,"eko",5],["Volkswagen Polo Hatchback",180,"eko",5],["Toyota Vios (2022)",180,"eko",5],["Toyota Yaris (2022)",200,"eko",5],["Honda City S (2024)",200,"eko",5],
+["Toyota Avanza",120,"mpv",7],["Perodua Alza",140,"mpv",7],["Proton Exora",140,"mpv",7],["Nissan Livina Impul",140,"mpv",7],["Proton Ertiga",150,"mpv",7],["Honda BR-V",160,"mpv",7],["Toyota Wish S",180,"mpv",7],["Perodua Aruz",180,"mpv",7],["Toyota Sienta",200,"mpv",7],["Toyota Rush",200,"mpv",7],["Perodua Alza (2024)",250,"mpv",7],["Toyota Innova X",250,"mpv",7],["Nissan Serena",250,"mpv",8],
+["Mitsubishi ASX",150,"suv",5],["Renault Captur",160,"suv",5],["Honda HR-V",180,"suv",5],["Subaru XV",200,"suv",5],["Proton X50",200,"suv",5],["Honda CR-V",250,"suv",5],["Volkswagen Tiguan",250,"suv",5],["Mitsubishi Outlander",250,"suv",7],["BMW X1 (2021)",300,"suv",5],["Mitsubishi Triton 4x4",300,"suv",5],
+["Toyota Vellfire Z",350,"mewah",8],["Nissan Serena Hybrid",400,"mewah",8],["Kia Carnival",450,"mewah",11],["Toyota Vellfire ZG",550,"mewah",7],["Kia Carnival (2024)",600,"mewah",11],["Toyota Alphard AGH40 (2025)",1200,"mewah",7]],kat='all';
+ function rm(n){return 'RM'+n.toLocaleString('en-MY')}
+ function lukis(){var k=ok?Math.ceil(hari()):0,h='';
+  CARS.forEach(function(c,ix){if(kat!=='all'&&c[2]!==kat)return;
+   h+='<div class="fc"><div class="nm"><b>'+c[0]+'</b><small>'+c[3]+' tempat</small></div><div class="pr"><strong>'+rm(c[1])+'</strong><small>'+(k?'<span class="tot">'+k+' hari = '+rm(c[1]*k)+'</span>':'sehari')+'</small></div><button class="pick" type="button" data-i="'+ix+'">Tempah</button></div>'});
+  $('fleet').innerHTML=h;
+  document.querySelectorAll('#fleet .pick').forEach(function(b){b.onclick=function(){tempah(CARS[+b.dataset.i])}})}
+ ['all','eko','mpv','suv','mewah'].forEach(function(c){$('n-'+c).textContent=CARS.filter(function(x){return c==='all'||x[2]===c}).length});
+ function pilihKat(c){kat=c;document.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.c===c?'true':'false')});lukis()}
+ document.querySelectorAll('.chip').forEach(function(b){b.onclick=function(){pilihKat(b.dataset.c)}});
  $('bk').onsubmit=function(e){e.preventDefault();if(!sah())return;ok=true;
   $('sumt').innerHTML=ringkas();$('sum').classList.add('on');
-  var tgt=jenis==='van'?document.querySelector('.car:nth-child(3)'):$('kereta');
-  $('kereta').scrollIntoView({behavior:'smooth'});
-  if(jenis==='van'){document.querySelectorAll('.car')[2].classList.add('flash');document.querySelectorAll('.car')[4].classList.add('flash');setTimeout(function(){document.querySelectorAll('.flash').forEach(function(x){x.classList.remove('flash')})},1400)}};
+  pilihKat(jenis==='van'?'mpv':kat);$('kereta').scrollIntoView({behavior:'smooth'})};
  $('ubah').onclick=function(){$('tempah').scrollIntoView({behavior:'smooth'})};
- document.querySelectorAll('.pick').forEach(function(b){b.onclick=function(){
+ function tempah(c){
   if(!ok||!sah()){$('tempah').scrollIntoView({behavior:'smooth'});if(!er.textContent)er.textContent='Pilih tarikh dahulu, kemudian tekan Semak kereta.';return}
-  var car=b.closest('.car').dataset.car,k=Math.ceil(hari()),lr=rtw.classList.contains('on')?$('lr').value:$('lc').value;
-  var m='Salam '+NM+', saya nak sewa kereta.\n\nKereta: '+car+'\nAmbil: '+f(d1.value)+' '+t1.value+' di '+$('lc').value+'\nPulang: '+f(d2.value)+' '+t2.value+' di '+lr+'\nTempoh: '+k+' hari\n\nBoleh semak kereta yang ada dan harga?';
-  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(m),'_blank')}});
+  var k=Math.ceil(hari()),lr=rtw.classList.contains('on')?$('lr').value:$('lc').value;
+  var m='Salam '+NM+', saya nak sewa kereta.\n\nKereta: '+c[0]+' ('+rm(c[1])+'/hari)\nAmbil: '+f(d1.value)+' '+t1.value+' di '+$('lc').value+'\nPulang: '+f(d2.value)+' '+t2.value+' di '+lr+'\nTempoh: '+k+' hari\nAnggaran: '+rm(c[1]*k)+'\n\nBoleh sahkan kereta ada?';
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(m),'_blank')}
+ lukis();
  var lb=$('lb');
  document.querySelectorAll('.gal figure,.pgrid img').forEach(function(g){g.onclick=function(){lb.querySelector('img').src=(g.querySelector('img')||g).src;lb.classList.add('on')}});
  lb.onclick=function(){lb.classList.remove('on')};
